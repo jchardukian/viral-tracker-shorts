@@ -3,8 +3,106 @@
   "explore": 0.3,
   "minPosts": 3,
   "weights": {
-    "youtube": {},
-    "tiktok": {}
+    "youtube": {
+      "caption": {
+        "POV: This finally happens to you": 0.2504,
+        "Imagine waking up to this": 0.1144,
+        "Use this song to go viral": 0.1144,
+        "POV: You used this sound and got {count} subscribers": 0.1144,
+        "Will you subscribe?": 0.1144,
+        "POV: Getting {count} subscribers": 0.1144,
+        "POV: Your channel finally takes off": 0.1134,
+        "One viral video changes everything": 0.0643
+      },
+      "audio_id": {
+        "trk-phonk-cowbell": 0.1082,
+        "trk-jersey-club": 0.0805,
+        "trk-feelgood-pop": 0.0676,
+        "trk-hype-trap": 0.0676,
+        "trk-hyperpop": 0.0676,
+        "trk-funk-house": 0.0676,
+        "trk-vocal-pop-trillion": 0.0676,
+        "trk-vocal-trap-chant": 0.0676,
+        "trk-vocal-rnb-numbers": 0.0676,
+        "trk-vocal-edm-wake-up": 0.0676,
+        "trk-vocal-afrobeats-run-it-up": 0.0676,
+        "trk-vocal-poppunk-blow-up": 0.0676,
+        "trk-vocal-kpop-oh-my": 0.0676,
+        "trk-vocal-drill-check-the-count": 0.0676
+      },
+      "count_tier": {
+        "300": 0.1933,
+        "10K": 0.2765,
+        "100K": 0.2362,
+        "1B": 0.188,
+        "1M": 0.1059
+      },
+      "length_tier": {
+        "18s": 0.3596,
+        "9s": 0.3286,
+        "13s": 0.3118
+      },
+      "post_time": {
+        "07:13": 0.2091,
+        "09:41": 0.2091,
+        "15:26": 0.2091,
+        "21:52": 0.2091,
+        "11:07": 0.0818,
+        "18:23": 0.0818
+      }
+    },
+    "tiktok": {
+      "caption": {
+        "POV: This finally happens to you": 0.2147,
+        "Use this sound to go viral": 0.1224,
+        "POV: You used this sound and got {count} followers": 0.1224,
+        "Will you follow?": 0.1224,
+        "POV: Getting {count} followers": 0.1224,
+        "POV: Your TikTok finally blows up": 0.1125,
+        "The follower growth everyone wants": 0.1039,
+        "Imagine opening TikTok to this": 0.0793
+      },
+      "audio_id": {
+        "trk-phonk-cowbell": 0.0927,
+        "trk-jersey-club": 0.0831,
+        "trk-feelgood-pop": 0.0687,
+        "trk-hype-trap": 0.0687,
+        "trk-hyperpop": 0.0687,
+        "trk-funk-house": 0.0687,
+        "trk-vocal-pop-trillion": 0.0687,
+        "trk-vocal-trap-chant": 0.0687,
+        "trk-vocal-rnb-numbers": 0.0687,
+        "trk-vocal-edm-wake-up": 0.0687,
+        "trk-vocal-afrobeats-run-it-up": 0.0687,
+        "trk-vocal-poppunk-blow-up": 0.0687,
+        "trk-vocal-kpop-oh-my": 0.0687,
+        "trk-vocal-drill-check-the-count": 0.0687
+      },
+      "template_variant": {
+        "analytics": 0.5618,
+        "profile": 0.4382
+      },
+      "count_tier": {
+        "300": 0.2736,
+        "1B": 0.2237,
+        "10K": 0.2024,
+        "100K": 0.1881,
+        "1M": 0.1122
+      },
+      "length_tier": {
+        "9s": 0.3333,
+        "13s": 0.3333,
+        "18s": 0.3333
+      },
+      "post_time": {
+        "19:37": 0.263,
+        "07:47": 0.1581,
+        "10:19": 0.1581,
+        "16:08": 0.1581,
+        "22:14": 0.1581,
+        "12:11": 0.1048
+      }
+    }
   },
   "autoPublish": true,
   "_autoPublish": "Owner authorised fully automatic scheduling of new batches on 2026-11-21. Set to false to require `queue approve` again.",

@@ -97,7 +97,8 @@ export function syncFromQueue(rows: Row[], items: QueueItem[], opts: { includeUn
       platform: i.platform,
       post_id: i.remoteId ?? prev?.post_id ?? "",
       video_id: i.videoId,
-      publish_date: (i.published?.sentAt ?? i.dueAt).slice(0, 10),
+      // the scheduled local date, so it lines up with post_time (sentAt is UTC and can fall on the next day)
+      publish_date: i.dueAt.slice(0, 10),
       caption: i.caption,
       audio_id: i.audioId ?? "",
       template_variant: i.variant,
