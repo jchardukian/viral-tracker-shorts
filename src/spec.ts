@@ -46,6 +46,8 @@ export interface CaptionConfig {
   /** titles of the simulated "latest content" cards */
   contentTitles: string[];
   titles: string[];
+  /** hashtag sets appended to the post title; which set a post gets is a tested factor */
+  keywords?: { id: string; tags: string }[];
   description: string;
 }
 

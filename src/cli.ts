@@ -2,7 +2,7 @@ import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync
 import { basename, join } from "node:path";
 import { contactSheet, probe, renderStill } from "./engine/encode.ts";
 import { ROOT } from "./engine/draw.ts";
-import { applyBufferMetrics, importMetrics, parseCsv, readLedger, summarize, syncFromQueue, writeLedger } from "./analytics.ts";
+import { applyBufferMetrics, importMetrics, parseCsv, readLedger, summarize, syncFromQueue, weeklyTrend, writeLedger } from "./analytics.ts";
 import { detectBeat } from "./audio/beat.ts";
 import { generateTrack, HOOK_FIRST, variationPrompt } from "./audio/generate.ts";
 import { type AudioLibrary, loadLibrary } from "./audio/library.ts";
@@ -60,6 +60,7 @@ function computeWeights(rows: ReturnType<typeof readLedger>, print = true): { ne
       count_tier: (ch.countTiers ?? []).map((t) => t.id),
       length_tier: (ch.lengthTiers ?? []).map((t) => t.id),
       post_time: loadSchedule().slots[pf].flat(),
+      keyword_set: (caps[pf].keywords ?? []).map((k) => k.id),
     };
     for (const by of DIMENSIONS) {
       const ranked = recommend(rows, pf, by, options[by], exp);
@@ -232,7 +233,7 @@ async function main() {
           Object.assign(prev, { key, dueAt, file });
           prev.history.push({ at: new Date().toISOString(), event: `validation slot moved to ${dueAt}` });
         } else {
-          queue.enqueue({ key, videoId, batchId: "validation", platform, file, audioMode: m.audio.mode, caption: m.caption, audioId: m.audio.soundId, variant: m.variant, countTier: m.countTier ?? null, lengthTier: m.lengthTier ?? null, title: m.title, text: m.text, dueAt });
+          queue.enqueue({ key, videoId, batchId: "validation", platform, file, audioMode: m.audio.mode, caption: m.caption, audioId: m.audio.soundId, variant: m.variant, countTier: m.countTier ?? null, lengthTier: m.lengthTier ?? null, keywordSet: "plain", title: m.title, text: m.text, dueAt });
         }
         console.log(`${videoId}: ${sample}.mp4 due ${dueAt} (${prev?.status ?? "pending_approval"})`);
       }
@@ -477,10 +478,15 @@ async function main() {
       writeLedger(LEDGER_PATH, rows);
       console.log(`updated ${n} row(s) from Buffer`);
     } else if (sub === "report") {
-      for (const by of ["platform", "caption", "audio_id", "template_variant", "count_tier", "length_tier", "post_time"] as const) {
+      for (const by of ["platform", "caption", "audio_id", "template_variant", "count_tier", "length_tier", "post_time", "keyword_set"] as const) {
         console.log(`\nby ${by}`);
         console.table(summarize(rows, by));
       }
+    } else if (sub === "trend") {
+      // week-over-week progress per platform, plus the channel snapshots the owner has sent
+      console.table(weeklyTrend(rows));
+      const snap = join(ROOT, "data", "analytics", "channel.csv");
+      if (existsSync(snap)) console.table(parseCsv(readFileSync(snap, "utf8")));
     } else if (sub === "recommend") {
       // turn results into weights for the next batch; --write saves them
       const { next } = computeWeights(rows);
@@ -488,7 +494,7 @@ async function main() {
         writeFileSync(join(ROOT, "config", "experiment.json"), JSON.stringify(next, null, 2) + "\n");
         console.log("\nsaved to config/experiment.json; the next `batch` will follow these shares");
       } else console.log("\n(preview only; add --write to apply to the next batch)");
-    } else throw new Error("analytics <export|import|pull|report|recommend>");
+    } else throw new Error("analytics <export|import|pull|report|trend|recommend>");
   } else {
     console.log(`usage:
   npm run samples                          render the 6 approval samples into samples/

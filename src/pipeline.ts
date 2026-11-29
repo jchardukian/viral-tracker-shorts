@@ -15,6 +15,7 @@ export interface Manifest {
   variant: string;
   countTier: string | null;
   lengthTier: string | null;
+  keywordSet: string | null;
   /** stock clip ids, for scenic videos */
   footage: string[] | null;
   file: string;
@@ -36,6 +37,8 @@ export interface Manifest {
 
 export interface Planned {
   spec: VideoSpec;
+  /** which hashtag set the title carries */
+  keywordSet?: string | null;
   title: string;
   text: string;
   dueAt: string | null;
@@ -63,6 +66,7 @@ export async function renderOne(p: Planned, dir: string, opts: { silentTwin?: bo
     variant: spec.variant,
     countTier: spec.countTier,
     lengthTier: spec.lengthTier,
+    keywordSet: p.keywordSet ?? null,
     footage,
     file,
     silentFile,
@@ -117,7 +121,7 @@ export function planSamples(date: string): Planned[] {
         targetSec: s.targetSec,
         disclosure: channels.disclosure,
       }),
-      title: cap.titles[s.caption % cap.titles.length],
+      title: `${cap.titles[s.caption % cap.titles.length]} ${cap.keywords?.[0]?.tags ?? ""}`.trim(),
       text: cap.description,
       dueAt: null,
     };
@@ -152,6 +156,8 @@ export function planBatch(start: string, days: number, platforms: Platform[] = P
     // final-count sizes to test (300 ... 1B); not used when real history is configured
     const tiers = channels[platform].history ? [] : (channels.countTiers ?? []);
     const tierIds = tiers.length ? tiers.map((t) => t.id) : ["(configured)"];
+    const keywords = cap.keywords ?? [];
+    const keywordIds = keywords.length ? keywords.map((k) => k.id) : ["(none)"];
     const lengths = channels.lengthTiers ?? [];
     const lengthIds = lengths.length ? lengths.map((t) => t.id) : ["(varied)"];
     const plan = design(
@@ -165,6 +171,7 @@ export function planBatch(start: string, days: number, platforms: Platform[] = P
         apportion(lengthIds, w.length_tier, n),
         // posting time: each daily slot draws from its own pool of times
         { bySlot: pools.map((pool) => apportion(pool, w.post_time, days)) },
+        apportion(keywordIds, w.keyword_set, n),
       ],
       rng(hashSeed(`design|${platform}|${start}|${days}`)),
     );
@@ -196,7 +203,8 @@ export function planBatch(start: string, days: number, platforms: Platform[] = P
             targetSec: length ? length.seconds : 13 + rng(hashSeed(id))() * 5,
             disclosure: channels.disclosure,
           }),
-          title: cap.titles[r.caption % cap.titles.length],
+          title: `${cap.titles[r.caption % cap.titles.length]} ${keywords[plan[6][k]]?.tags ?? ""}`.trim(),
+          keywordSet: keywords[plan[6][k]]?.id ?? null,
           text: cap.description,
           dueAt: zonedIso(date, hhmm, schedule.timezone),
         });
@@ -220,9 +228,9 @@ export function loadExperiment(): ExperimentConfig {
 /** The experiment plan as a CSV: one row per planned post, before anything is rendered. */
 export function planCsv(plans: Planned[]): string {
   const q = (v: unknown) => `"${String(v ?? "").replace(/"/g, '""')}"`;
-  const head = "platform,video_id,due_at,caption,audio_id,audio_mode,native_sound_link,template_variant,count_tier,length_tier,duration_sec,final_count,title";
+  const head = "platform,video_id,due_at,caption,audio_id,audio_mode,native_sound_link,template_variant,count_tier,length_tier,keyword_set,duration_sec,final_count,title";
   return (
-    [head, ...plans.map((p) => [p.spec.platform, p.spec.id, p.dueAt, p.spec.captionKey, p.spec.audio.soundId, p.spec.audio.mode, p.spec.audio.link, p.spec.variant, p.spec.countTier, p.spec.lengthTier, p.spec.durationSec.toFixed(2), p.spec.endCount, p.title].map(q).join(","))].join("\n") + "\n"
+    [head, ...plans.map((p) => [p.spec.platform, p.spec.id, p.dueAt, p.spec.captionKey, p.spec.audio.soundId, p.spec.audio.mode, p.spec.audio.link, p.spec.variant, p.spec.countTier, p.spec.lengthTier, p.keywordSet, p.spec.durationSec.toFixed(2), p.spec.endCount, p.title].map(q).join(","))].join("\n") + "\n"
   );
 }
 
@@ -244,6 +252,7 @@ export function enqueueBatch(queue: Queue, batchId: string, manifests: Manifest[
       variant: m.variant,
       countTier: m.countTier,
       lengthTier: m.lengthTier,
+      keywordSet: m.keywordSet,
       title: m.title,
       text: m.text,
       dueAt: m.dueAt,

@@ -21,6 +21,7 @@ export const COLUMNS = [
   "final_count",
   "length_tier",
   "post_time",
+  "keyword_set",
   "views",
   "viewed_rate",
   "avg_watch_pct",
@@ -107,6 +108,7 @@ export function syncFromQueue(rows: Row[], items: QueueItem[], opts: { includeUn
       length_tier: i.lengthTier ?? prev?.length_tier ?? "",
       // local posting time as scheduled (HH:MM), for comparing times of day
       post_time: i.dueAt.slice(11, 16),
+      keyword_set: i.keywordSet ?? prev?.keyword_set ?? "",
       views: prev?.views ?? "",
       viewed_rate: prev?.viewed_rate ?? "",
       avg_watch_pct: prev?.avg_watch_pct ?? "",
@@ -207,7 +209,7 @@ const mean = (xs: (number | null)[]) => {
 };
 
 /** Compare captions, sounds or template variants. Rates are per 1,000 views. */
-export function summarize(rows: Row[], by: "platform" | "caption" | "audio_id" | "template_variant" | "count_tier" | "length_tier" | "post_time"): Group[] {
+export function summarize(rows: Row[], by: "platform" | "caption" | "audio_id" | "template_variant" | "count_tier" | "length_tier" | "post_time" | "keyword_set"): Group[] {
   const groups = new Map<string, Row[]>();
   for (const r of rows) {
     const k = by === "platform" ? r.platform : `${r.platform} · ${r[by] || "(none)"}`;
@@ -235,4 +237,48 @@ export function summarize(rows: Row[], by: "platform" | "caption" | "audio_id" |
       };
     })
     .sort((a, b) => a.key.localeCompare(b.key));
+}
+
+// ---------- week-over-week progress ---------------------------------------------------
+
+export interface WeekTrend {
+  platform: string;
+  /** Monday of the week (YYYY-MM-DD) */
+  week: string;
+  posts: number;
+  views: number;
+  medianViews: number | null;
+  bestViews: number | null;
+  avgViewedRate: number | null;
+  followersGained: number | null;
+}
+
+/** One row per platform per calendar week, so progress can be tracked over time. */
+export function weeklyTrend(rows: Row[]): WeekTrend[] {
+  const monday = (date: string) => {
+    const d = new Date(`${date}T00:00:00Z`);
+    d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7));
+    return d.toISOString().slice(0, 10);
+  };
+  const groups = new Map<string, Row[]>();
+  for (const r of rows.filter((r) => r.views !== "")) {
+    const k = `${r.platform}|${monday(r.publish_date)}`;
+    groups.set(k, [...(groups.get(k) ?? []), r]);
+  }
+  return [...groups.entries()]
+    .map(([k, rs]) => {
+      const v = rs.map((r) => Number(r.views)).sort((a, b) => a - b);
+      const f = rs.filter((r) => r.followers_gained !== "");
+      return {
+        platform: k.split("|")[0],
+        week: k.split("|")[1],
+        posts: rs.length,
+        views: v.reduce((a, b) => a + b, 0),
+        medianViews: v.length ? v[Math.floor((v.length - 1) / 2)] : null,
+        bestViews: v.length ? v[v.length - 1] : null,
+        avgViewedRate: mean(rs.map((r) => num(r.viewed_rate))),
+        followersGained: f.length ? f.reduce((a, r) => a + Number(r.followers_gained), 0) : null,
+      };
+    })
+    .sort((a, b) => (a.platform + a.week).localeCompare(b.platform + b.week));
 }

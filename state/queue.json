@@ -13,7 +13,7 @@
       "variant": "analytics",
       "countTier": "300",
       "title": "POV: your TikTok finally blows up #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-11-21T18:35:00-06:00",
       "mediaUrl": null,
       "status": "scheduled",
@@ -37,7 +37,8 @@
           "event": "published automatically: https://tiktok.com/@oh.my.trillion/video/7710787833107139854"
         }
       ],
-      "lengthTier": "18s"
+      "lengthTier": "18s",
+      "keywordSet": "plain"
     },
     {
       "key": "validation-youtube",
@@ -75,7 +76,8 @@
           "event": "published automatically: https://www.youtube.com/watch?v=N0OGH4KB1kw"
         }
       ],
-      "lengthTier": "18s"
+      "lengthTier": "18s",
+      "keywordSet": "plain"
     },
     {
       "key": "5273bd35885deaab8446c498",
@@ -125,7 +127,8 @@
         "externalLink": "https://www.youtube.com/shorts/_pHqMqaPvFE",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "6bb6d0513a4db886a6c663f3",
@@ -175,7 +178,8 @@
         "externalLink": "https://www.youtube.com/shorts/VmqfGo9rq9I",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "722e44b5a901877430a87c4e",
@@ -225,7 +229,8 @@
         "externalLink": "https://www.youtube.com/shorts/J4FtMZiD7m8",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "c2aee23b8a8caefbf98edf10",
@@ -275,7 +280,8 @@
         "externalLink": "https://www.youtube.com/shorts/DPZUTeXZQp4",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "b9cc0c77671e02ce389ad87d",
@@ -329,7 +335,8 @@
         "externalLink": "https://www.youtube.com/shorts/WvRhtZpxTyc",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "b9ab5b53e81916aa8bcb3224",
@@ -383,7 +390,8 @@
         "externalLink": "https://www.youtube.com/shorts/KbxIqheGw0o",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "9610d3984f9106ba253b3938",
@@ -437,7 +445,8 @@
         "externalLink": "https://www.youtube.com/shorts/HUYpsqLJPK0",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "de6c9ba0f2f707bb45b7358c",
@@ -491,7 +500,8 @@
         "externalLink": "https://www.youtube.com/shorts/7zaA4pF48II",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "d8728cc2d29643c640a01d12",
@@ -541,7 +551,8 @@
         "externalLink": "https://www.youtube.com/shorts/lXCd3DSCua8",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "c51d1ccd1ca48490dda6961c",
@@ -591,7 +602,8 @@
         "externalLink": "https://www.youtube.com/shorts/qpI4k--2JeE",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "2ed96b13e3474a40ba8f58ba",
@@ -645,7 +657,8 @@
         "externalLink": "https://www.youtube.com/shorts/LPC59Nztb4M",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "fdfbc77030239ae87ed59116",
@@ -699,7 +712,8 @@
         "externalLink": "https://www.youtube.com/shorts/ZyH6T1rRTuQ",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "fb84ce154dbf91bac0daee30",
@@ -753,7 +767,8 @@
         "externalLink": "https://www.youtube.com/shorts/d-ehCVMWXAE",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "31ebc1d3e3a3ffbb0217ee5e",
@@ -807,7 +822,8 @@
         "externalLink": "https://www.youtube.com/shorts/ArQhnkqa4yo",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "f497105e1a4c05cf79f03b52",
@@ -857,7 +873,8 @@
         "externalLink": "https://www.youtube.com/shorts/6OvNFphmPHs",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "769da8bc43209da87e839e72",
@@ -911,7 +928,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "47768623679fcc1424a57cc6",
@@ -965,7 +983,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "d3582ebbd012bd1ced1d449c",
@@ -1019,7 +1038,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "c5ee064fc3b5ac56fae94e1a",
@@ -1073,7 +1093,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "b1b64d30a8aed744f8da6ecd",
@@ -1123,7 +1144,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "307ab0c568b3ca25704cbf37",
@@ -1177,7 +1199,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "26b0bca2bdeb08c2dabaa638",
@@ -1231,7 +1254,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "4e11ddcfe7eacf88ac925cec",
@@ -1285,7 +1309,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "83256e5841ea13e8e9721bf6",
@@ -1335,7 +1360,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "0d682c249937c6ac0747739a",
@@ -1385,7 +1411,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "40127cd1332b1e539b84d8d2",
@@ -1439,7 +1466,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "9b86e036df0756e2f1ae477d",
@@ -1489,7 +1517,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "84194650d9f820c1ada7dbfa",
@@ -1543,7 +1572,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "6c2fab4888caf9d97efc1f4c",
@@ -1557,7 +1587,7 @@
       "variant": "profile",
       "countTier": "1M",
       "title": "POV: this finally happens to you #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-11-22T12:11:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-11-22-a-b950d223ac28.mp4",
       "status": "scheduled",
@@ -1593,7 +1623,8 @@
         "externalLink": "https://www.tiktok.com/@oh.my.trillion/video/7711059924540755231?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "bab8520531b2409b09e49da4",
@@ -1607,7 +1638,7 @@
       "variant": "profile",
       "countTier": "100K",
       "title": "the follower growth everyone wants #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-11-22T19:37:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-11-22-b-cf0b1fee4771.mp4",
       "status": "scheduled",
@@ -1643,7 +1674,8 @@
         "externalLink": "https://www.tiktok.com/@oh.my.trillion/video/7711174842489376013?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "7ad6eb9e89c4dbb323b50247",
@@ -1657,7 +1689,7 @@
       "variant": "analytics",
       "countTier": "10K",
       "title": "POV: your TikTok finally blows up #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-11-23T10:19:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-11-23-a-2e2d6ae6e639.mp4",
       "status": "scheduled",
@@ -1697,7 +1729,8 @@
         "externalLink": "https://www.tiktok.com/@oh.my.trillion/video/7711402182330928397?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "d336165adde59b83636e0690",
@@ -1711,7 +1744,7 @@
       "variant": "analytics",
       "countTier": "1M",
       "title": "POV: your TikTok finally blows up #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-11-23T22:14:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-11-23-b-bcf08435f9e0.mp4",
       "status": "scheduled",
@@ -1751,7 +1784,8 @@
         "externalLink": "https://www.tiktok.com/@oh.my.trillion/video/7711586366244654349?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "c8cfbb0bb57bc7c1d4c86623",
@@ -1765,7 +1799,7 @@
       "variant": "analytics",
       "countTier": "300",
       "title": "use this sound to go viral #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-11-24T12:11:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-11-24-a-9d2331535931.mp4",
       "status": "scheduled",
@@ -1801,7 +1835,8 @@
         "externalLink": "https://www.tiktok.com/@oh.my.trillion/video/7711802082096860430?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "e9ca9adba08346b05acb4b9f",
@@ -1815,7 +1850,7 @@
       "variant": "profile",
       "countTier": "100K",
       "title": "POV: your TikTok finally blows up #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-11-24T19:37:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-11-24-b-c47f7bf84572.mp4",
       "status": "scheduled",
@@ -1851,7 +1886,8 @@
         "externalLink": "https://www.tiktok.com/@oh.my.trillion/video/7711917052109360397?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "3fc56924be181a8c7baa51cb",
@@ -1865,7 +1901,7 @@
       "variant": "profile",
       "countTier": "1M",
       "title": "imagine opening TikTok to this #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-11-25T12:11:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-11-25-a-3f3ebe789c95.mp4",
       "status": "scheduled",
@@ -1901,7 +1937,8 @@
         "externalLink": "https://www.tiktok.com/@oh.my.trillion/video/7712173431055305998?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "c64977e87e432e8cf3044bae",
@@ -1915,7 +1952,7 @@
       "variant": "analytics",
       "countTier": "1B",
       "title": "POV: this finally happens to you #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-11-25T19:37:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-11-25-b-41d80a75bc3a.mp4",
       "status": "scheduled",
@@ -1951,7 +1988,8 @@
         "externalLink": "https://www.tiktok.com/@oh.my.trillion/video/7712288147073207565?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "5d246766d1d5f3ab72d693b0",
@@ -1965,7 +2003,7 @@
       "variant": "analytics",
       "countTier": "300",
       "title": "the follower growth everyone wants #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-11-26T07:47:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-11-26-a-930191bfd25f.mp4",
       "status": "scheduled",
@@ -2005,7 +2043,8 @@
         "externalLink": "https://www.tiktok.com/@oh.my.trillion/video/7712476281509530893?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "5cdfc9e6c4c987ef8167c994",
@@ -2019,7 +2058,7 @@
       "variant": "analytics",
       "countTier": "10K",
       "title": "imagine opening TikTok to this #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-11-26T16:08:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-11-26-b-12b09362b048.mp4",
       "status": "scheduled",
@@ -2059,7 +2098,8 @@
         "externalLink": "https://www.tiktok.com/@oh.my.trillion/video/7712605326843088141?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "6d7054aeb1ef5a940d213b95",
@@ -2073,7 +2113,7 @@
       "variant": "analytics",
       "countTier": "100K",
       "title": "imagine opening TikTok to this #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-11-27T07:47:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-11-27-a-311be9da1137.mp4",
       "status": "scheduled",
@@ -2113,7 +2153,8 @@
         "externalLink": "https://www.tiktok.com/@oh.my.trillion/video/7712847224710958350?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "40f74ba3cc09526b64ee7a6c",
@@ -2127,7 +2168,7 @@
       "variant": "profile",
       "countTier": "10K",
       "title": "use this sound to go viral #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-11-27T22:14:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-11-27-b-48fbafb018c1.mp4",
       "status": "scheduled",
@@ -2167,7 +2208,8 @@
         "externalLink": "https://www.tiktok.com/@oh.my.trillion/video/7713070742631353613?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "06415ba81381c94eaa63877c",
@@ -2181,7 +2223,7 @@
       "variant": "profile",
       "countTier": "300",
       "title": "POV: this finally happens to you #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-11-28T10:19:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-11-28-a-e1129d91ce00.mp4",
       "status": "scheduled",
@@ -2221,7 +2263,8 @@
         "externalLink": "https://www.tiktok.com/@oh.my.trillion/video/7713257503714200845?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "cdf7bf964ee2b0e645060b79",
@@ -2235,7 +2278,7 @@
       "variant": "profile",
       "countTier": "1B",
       "title": "the follower growth everyone wants #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-11-28T16:08:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-11-28-b-0a424a3820c0.mp4",
       "status": "scheduled",
@@ -2275,7 +2318,8 @@
         "externalLink": "https://www.tiktok.com/@oh.my.trillion/video/7713347480632511758?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "45866da2cae5dfa9f8302a04",
@@ -2289,7 +2333,7 @@
       "variant": "profile",
       "countTier": "100K",
       "title": "imagine opening TikTok to this #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-11-29T12:11:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-11-29-a-c8c4b5d13375.mp4",
       "status": "scheduled",
@@ -2325,7 +2369,8 @@
         "externalLink": "https://tiktok.com/@oh.my.trillion/video/7713657473269370125",
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "23f2ff3ba9cb2dc834979328",
@@ -2339,7 +2384,7 @@
       "variant": "profile",
       "countTier": "300",
       "title": "the follower growth everyone wants #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-11-29T22:14:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-11-29-b-b83d6e1b99fc.mp4",
       "status": "scheduled",
@@ -2379,7 +2424,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "92d921c7b4664da0c9f36268",
@@ -2393,7 +2439,7 @@
       "variant": "profile",
       "countTier": "10K",
       "title": "POV: this finally happens to you #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-11-30T12:11:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-11-30-a-8454a395bed7.mp4",
       "status": "scheduled",
@@ -2429,7 +2475,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "0ea15e397868bd6668684b74",
@@ -2443,7 +2490,7 @@
       "variant": "analytics",
       "countTier": "1M",
       "title": "use this sound to go viral #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-11-30T16:08:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-11-30-b-0bd128fa58fa.mp4",
       "status": "scheduled",
@@ -2483,7 +2530,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "6ca99b18bdfb419bd7279de3",
@@ -2497,7 +2545,7 @@
       "variant": "analytics",
       "countTier": "1M",
       "title": "the follower growth everyone wants #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-01T10:19:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-12-01-a-8d0a40b90ad2.mp4",
       "status": "scheduled",
@@ -2537,7 +2585,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "c8a67863e30927d1e810ad80",
@@ -2551,7 +2600,7 @@
       "variant": "analytics",
       "countTier": "100K",
       "title": "POV: this finally happens to you #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-01T22:14:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-12-01-b-d3cfcbb23c32.mp4",
       "status": "scheduled",
@@ -2591,7 +2640,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "1a6d61220003b886d943fbe0",
@@ -2605,7 +2655,7 @@
       "variant": "profile",
       "countTier": "1B",
       "title": "use this sound to go viral #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-02T07:47:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-12-02-a-c0aadda4a812.mp4",
       "status": "scheduled",
@@ -2645,7 +2695,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "7a1438b5e835a028b05b63e1",
@@ -2659,7 +2710,7 @@
       "variant": "profile",
       "countTier": "1B",
       "title": "imagine opening TikTok to this #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-02T22:14:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-12-02-b-d90527e88e29.mp4",
       "status": "scheduled",
@@ -2699,7 +2750,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "f325213cc6a0c0a6a77944d0",
@@ -2713,7 +2765,7 @@
       "variant": "profile",
       "countTier": "10K",
       "title": "POV: your TikTok finally blows up #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-03T07:47:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-12-03-a-0371726a7bfe.mp4",
       "status": "scheduled",
@@ -2753,7 +2805,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "f445949990b3d03392aa935e",
@@ -2767,7 +2820,7 @@
       "variant": "analytics",
       "countTier": "10K",
       "title": "the follower growth everyone wants #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-03T19:37:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-12-03-b-eba69dda0e3a.mp4",
       "status": "scheduled",
@@ -2803,7 +2856,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "611557578f95afb25364b54a",
@@ -2817,7 +2871,7 @@
       "variant": "analytics",
       "countTier": "100K",
       "title": "use this sound to go viral #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-04T10:19:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-12-04-a-d0baefb8fb3f.mp4",
       "status": "scheduled",
@@ -2857,7 +2911,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "b6ed05ff3605522b0e2e205b",
@@ -2871,7 +2926,7 @@
       "variant": "profile",
       "countTier": "300",
       "title": "POV: your TikTok finally blows up #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-04T16:08:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-12-04-b-7f6d6a9efeae.mp4",
       "status": "scheduled",
@@ -2911,7 +2966,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "be18857f1a73329ad126ec88",
@@ -2925,7 +2981,7 @@
       "variant": "analytics",
       "countTier": "1B",
       "title": "POV: your TikTok finally blows up #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-05T12:11:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-12-05-a-09a69e517f0f.mp4",
       "status": "scheduled",
@@ -2961,7 +3017,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "c02164deb52da2fecf5062b7",
@@ -2975,7 +3032,7 @@
       "variant": "analytics",
       "countTier": "300",
       "title": "imagine opening TikTok to this #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-05T19:37:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-11-22_14d/tiktok-2026-12-05-b-958b6f8e0d4c.mp4",
       "status": "scheduled",
@@ -3011,7 +3068,8 @@
         "externalLink": null,
         "error": null,
         "checkedAt": "2026-11-29T22:48:50.710Z"
-      }
+      },
+      "keywordSet": "plain"
     },
     {
       "key": "c7b69e20b1ce44ef51e14a1b",
@@ -3054,7 +3112,8 @@
           "at": "2026-11-29T22:51:45.354Z",
           "event": "scheduled as 6b0cac813e3c740122f36696"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "87eb48ff835dc7c75d937c34",
@@ -3097,7 +3156,8 @@
           "at": "2026-11-29T22:51:46.016Z",
           "event": "scheduled as 6b0cac81ccd8867028391b32"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "f249d2908d2ed31cb0ab0baa",
@@ -3140,7 +3200,8 @@
           "at": "2026-11-29T22:51:46.509Z",
           "event": "scheduled as 6b0cac82fdca5b48940e0ebf"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "7a9fde93b968e6e6f7060b61",
@@ -3183,7 +3244,8 @@
           "at": "2026-11-29T22:51:47.058Z",
           "event": "scheduled as 6b0cac827409e3e862bc1195"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "1d92af276c537870aa99c615",
@@ -3226,7 +3288,8 @@
           "at": "2026-11-29T22:51:47.653Z",
           "event": "scheduled as 6b0cac8329c771e720e4fe35"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "37f79c538a6392aa47d69a76",
@@ -3269,7 +3332,8 @@
           "at": "2026-11-29T22:51:48.199Z",
           "event": "scheduled as 6b0cac847409e3e862bc1211"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "338da7af9523c4033cb0b39e",
@@ -3312,7 +3376,8 @@
           "at": "2026-11-29T22:51:48.738Z",
           "event": "scheduled as 6b0cac8429c771e720e4fe72"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "c88d75318078c06fbfb54934",
@@ -3355,7 +3420,8 @@
           "at": "2026-11-29T22:51:49.380Z",
           "event": "scheduled as 6b0cac857409e3e862bc1266"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "7f4a2122fa7438d1ee2cfae9",
@@ -3398,7 +3464,8 @@
           "at": "2026-11-29T22:51:50.016Z",
           "event": "scheduled as 6b0cac85ccd8867028391cdb"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "397019deb54a7e1f9ccd531c",
@@ -3441,7 +3508,8 @@
           "at": "2026-11-29T22:51:50.617Z",
           "event": "scheduled as 6b0cac86f3fb62025674802b"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "16bb2a5bd9868a381fef80b6",
@@ -3484,7 +3552,8 @@
           "at": "2026-11-29T22:51:51.143Z",
           "event": "scheduled as 6b0cac873e3c740122f36838"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "de2c8d0b0f6e8a7c760dfd0e",
@@ -3527,7 +3596,8 @@
           "at": "2026-11-29T22:51:51.669Z",
           "event": "scheduled as 6b0cac877409e3e862bc12ea"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "ebe97c10db389538d33b0930",
@@ -3570,7 +3640,8 @@
           "at": "2026-11-29T22:51:52.171Z",
           "event": "scheduled as 6b0cac88fdca5b48940e1020"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "7c9ee9c030c689f7e9b40cd3",
@@ -3613,7 +3684,8 @@
           "at": "2026-11-29T22:51:52.671Z",
           "event": "scheduled as 6b0cac88ccd8867028391da8"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "072eb4935760093cf596785d",
@@ -3628,7 +3700,7 @@
       "countTier": "300",
       "lengthTier": "13s",
       "title": "imagine opening TikTok to this #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-06T07:47:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-06_7d/tiktok-2026-12-06-a-8aa3633872c0.mp4",
       "status": "scheduled",
@@ -3656,7 +3728,8 @@
           "at": "2026-11-29T22:51:53.235Z",
           "event": "scheduled as 6b0cac8929c771e720e4ff6f"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "b190c36fe7a0a62e98dbc263",
@@ -3671,7 +3744,7 @@
       "countTier": "1B",
       "lengthTier": "9s",
       "title": "use this sound to go viral #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-06T16:08:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-06_7d/tiktok-2026-12-06-b-c0dcb22b637d.mp4",
       "status": "scheduled",
@@ -3699,7 +3772,8 @@
           "at": "2026-11-29T22:51:53.722Z",
           "event": "scheduled as 6b0cac89ccd8867028391e7c"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "817237670944b41dca17bbf6",
@@ -3714,7 +3788,7 @@
       "countTier": "100K",
       "lengthTier": "18s",
       "title": "POV: you used this sound #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-07T07:47:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-06_7d/tiktok-2026-12-07-a-8deede52b89c.mp4",
       "status": "scheduled",
@@ -3742,7 +3816,8 @@
           "at": "2026-11-29T22:51:54.275Z",
           "event": "scheduled as 6b0cac8a29c771e720e50007"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "94262d90624d50b1fd47a1fb",
@@ -3757,7 +3832,7 @@
       "countTier": "300",
       "lengthTier": "9s",
       "title": "POV: this finally happens to you #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-07T19:37:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-06_7d/tiktok-2026-12-07-b-d5cfde6a0ba3.mp4",
       "status": "scheduled",
@@ -3785,7 +3860,8 @@
           "at": "2026-11-29T22:51:54.802Z",
           "event": "scheduled as 6b0cac8afdca5b48940e10ba"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "3c1de56e163a85a2c991db27",
@@ -3800,7 +3876,7 @@
       "countTier": "100K",
       "lengthTier": "9s",
       "title": "POV: getting there #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-08T10:19:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-06_7d/tiktok-2026-12-08-a-670495e25b89.mp4",
       "status": "scheduled",
@@ -3828,7 +3904,8 @@
           "at": "2026-11-29T22:51:55.356Z",
           "event": "scheduled as 6b0cac8bf3fb6202567481c7"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "24937c78fa8b3cfaaf4fa19a",
@@ -3843,7 +3920,7 @@
       "countTier": "10K",
       "lengthTier": "18s",
       "title": "the follower growth everyone wants #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-08T22:14:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-06_7d/tiktok-2026-12-08-b-34ef29d0a58b.mp4",
       "status": "scheduled",
@@ -3871,7 +3948,8 @@
           "at": "2026-11-29T22:51:55.901Z",
           "event": "scheduled as 6b0cac8bf3fb6202567481fa"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "67d0b102be85a7fb27056e93",
@@ -3886,7 +3964,7 @@
       "countTier": "1M",
       "lengthTier": "9s",
       "title": "will you follow? #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-09T12:11:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-06_7d/tiktok-2026-12-09-a-01d8569d0376.mp4",
       "status": "scheduled",
@@ -3914,7 +3992,8 @@
           "at": "2026-11-29T22:51:56.410Z",
           "event": "scheduled as 6b0cac8cccd8867028391f69"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "04710d36d22ed3b75dcf5e5c",
@@ -3929,7 +4008,7 @@
       "countTier": "10K",
       "lengthTier": "18s",
       "title": "will you follow? #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-09T19:37:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-06_7d/tiktok-2026-12-09-b-0a7615085cb4.mp4",
       "status": "scheduled",
@@ -3957,7 +4036,8 @@
           "at": "2026-11-29T22:51:56.961Z",
           "event": "scheduled as 6b0cac8cfdca5b48940e1187"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "3d30876785b5ca97b3984ed5",
@@ -3972,7 +4052,7 @@
       "countTier": "1B",
       "lengthTier": "18s",
       "title": "POV: this finally happens to you #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-10T12:11:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-06_7d/tiktok-2026-12-10-a-6a5c93ac3786.mp4",
       "status": "scheduled",
@@ -4000,7 +4080,8 @@
           "at": "2026-11-29T22:51:57.560Z",
           "event": "scheduled as 6b0cac8d3e3c740122f36a56"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "61e443f955e821d9fe9493b9",
@@ -4015,7 +4096,7 @@
       "countTier": "100K",
       "lengthTier": "13s",
       "title": "POV: your TikTok finally blows up #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-10T16:08:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-06_7d/tiktok-2026-12-10-b-697bd293335e.mp4",
       "status": "scheduled",
@@ -4043,7 +4124,8 @@
           "at": "2026-11-29T22:51:58.147Z",
           "event": "scheduled as 6b0cac8e3e3c740122f36a99"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "b304581669f58ab0edc4eb5e",
@@ -4058,7 +4140,7 @@
       "countTier": "300",
       "lengthTier": "18s",
       "title": "use this sound to go viral #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-11T10:19:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-06_7d/tiktok-2026-12-11-a-e406789ccab0.mp4",
       "status": "scheduled",
@@ -4086,7 +4168,8 @@
           "at": "2026-11-29T22:51:58.688Z",
           "event": "scheduled as 6b0cac8eccd886702839202d"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "cf01cdd4b614d0b55d3b2ae4",
@@ -4101,7 +4184,7 @@
       "countTier": "1B",
       "lengthTier": "13s",
       "title": "POV: getting there #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-11T19:37:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-06_7d/tiktok-2026-12-11-b-d461afdf0989.mp4",
       "status": "scheduled",
@@ -4129,7 +4212,8 @@
           "at": "2026-11-29T22:51:59.263Z",
           "event": "scheduled as 6b0cac8ff3fb62025674831e"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "035d4f35e7ce887e41e75a81",
@@ -4144,7 +4228,7 @@
       "countTier": "10K",
       "lengthTier": "13s",
       "title": "POV: this finally happens to you #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-12T10:19:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-06_7d/tiktok-2026-12-12-a-c60882ff37af.mp4",
       "status": "scheduled",
@@ -4172,7 +4256,8 @@
           "at": "2026-11-29T22:51:59.758Z",
           "event": "scheduled as 6b0cac8f3e3c740122f36b28"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     },
     {
       "key": "b674676d0dddcc04def2cdac",
@@ -4187,7 +4272,7 @@
       "countTier": "300",
       "lengthTier": "13s",
       "title": "POV: you used this sound #fyp",
-      "text": "growth time-lapse animation · simulated numbers",
+      "text": "growth time-lapse animation \u00b7 simulated numbers",
       "dueAt": "2026-12-12T22:14:00-06:00",
       "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-06_7d/tiktok-2026-12-12-b-0cb2c6fb4323.mp4",
       "status": "scheduled",
@@ -4215,7 +4300,8 @@
           "at": "2026-11-29T22:52:00.635Z",
           "event": "scheduled as 6b0cac903e3c740122f36b5d"
         }
-      ]
+      ],
+      "keywordSet": "plain"
     }
   ]
 }

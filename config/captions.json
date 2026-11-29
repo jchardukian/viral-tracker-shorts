@@ -18,16 +18,34 @@
       "Why this worked"
     ],
     "titles": [
-      "POV: Your channel finally takes off #shorts",
-      "Imagine waking up to this #shorts",
-      "One viral video changes everything #shorts",
-      "POV: this finally happens to you #shorts",
-      "Use this song to go viral #shorts",
-      "POV: you used this sound #shorts",
-      "Will you subscribe? #shorts",
-      "POV: getting there #shorts"
+      "POV: Your channel finally takes off",
+      "Imagine waking up to this",
+      "One viral video changes everything",
+      "POV: this finally happens to you",
+      "Use this song to go viral",
+      "POV: you used this sound",
+      "Will you subscribe?",
+      "POV: getting there"
     ],
-    "description": "Growth time-lapse animation. The figures shown are simulated, not live analytics."
+    "description": "Growth time-lapse animation. The figures shown are simulated, not live analytics.",
+    "keywords": [
+      {
+        "id": "plain",
+        "tags": "#shorts"
+      },
+      {
+        "id": "growth",
+        "tags": "#shorts #youtubegrowth #subscribers"
+      },
+      {
+        "id": "small-creator",
+        "tags": "#shorts #smallyoutuber #newyoutuber"
+      },
+      {
+        "id": "viral",
+        "tags": "#shorts #viral #trending"
+      }
+    ]
   },
   "tiktok": {
     "captions": [
@@ -47,15 +65,33 @@
       "small account update"
     ],
     "titles": [
-      "POV: your TikTok finally blows up #fyp",
-      "imagine opening TikTok to this #fyp",
-      "the follower growth everyone wants #fyp",
-      "POV: this finally happens to you #fyp",
-      "use this sound to go viral #fyp",
-      "POV: you used this sound #fyp",
-      "will you follow? #fyp",
-      "POV: getting there #fyp"
+      "POV: your TikTok finally blows up",
+      "imagine opening TikTok to this",
+      "the follower growth everyone wants",
+      "POV: this finally happens to you",
+      "use this sound to go viral",
+      "POV: you used this sound",
+      "will you follow?",
+      "POV: getting there"
     ],
-    "description": "growth time-lapse animation · simulated numbers"
+    "description": "growth time-lapse animation · simulated numbers",
+    "keywords": [
+      {
+        "id": "plain",
+        "tags": "#fyp"
+      },
+      {
+        "id": "growth",
+        "tags": "#fyp #growth #followers"
+      },
+      {
+        "id": "small-creator",
+        "tags": "#fyp #smallcreator #newcreator"
+      },
+      {
+        "id": "viral",
+        "tags": "#fyp #viral #trending"
+      }
+    ]
   }
 }

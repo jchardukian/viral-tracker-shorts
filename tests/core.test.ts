@@ -5,7 +5,7 @@ import { join } from "node:path";
 import { test } from "node:test";
 import { activeSounds, AudioError, type AudioLibrary, loadLibrary, pickSound, resolveAudio, type Sound } from "../src/audio/library.ts";
 import { type Clip, pickFootage, probe, renderFrame, renderScenic, renderVideo } from "../src/engine/encode.ts";
-import { applyBufferMetrics, COLUMNS, importMetrics, parseCsv, readLedger, summarize, syncFromQueue, writeLedger } from "../src/analytics.ts";
+import { applyBufferMetrics, COLUMNS, importMetrics, parseCsv, readLedger, summarize, syncFromQueue, weeklyTrend, writeLedger } from "../src/analytics.ts";
 import { detectBeat } from "../src/audio/beat.ts";
 import { generateTrack, variationPrompt } from "../src/audio/generate.ts";
 import { synthBeat } from "../src/audio/synth.ts";
@@ -305,7 +305,7 @@ test("transient errors retry with backoff; permanent errors fail fast; past slot
 test("enqueueBatch is idempotent", () => {
   const dir = tmp();
   const q = new Queue(join(dir, "q.json"));
-  const m = planBatch("2026-11-23", 1).map((p) => ({ id: p.spec.id, platform: p.spec.platform, variant: p.spec.variant, countTier: p.spec.countTier, lengthTier: p.spec.lengthTier, caption: p.spec.captionKey, file: join(dir, `${p.spec.id}.mp4`), audio: p.spec.audio, title: p.title, text: p.text, dueAt: p.dueAt }) as Manifest);
+  const m = planBatch("2026-11-23", 1).map((p) => ({ id: p.spec.id, platform: p.spec.platform, variant: p.spec.variant, countTier: p.spec.countTier, lengthTier: p.spec.lengthTier, keywordSet: p.keywordSet ?? null, caption: p.spec.captionKey, file: join(dir, `${p.spec.id}.mp4`), audio: p.spec.audio, title: p.title, text: p.text, dueAt: p.dueAt }) as Manifest);
   assert.equal(enqueueBatch(q, "b", m), 4);
   assert.equal(enqueueBatch(new Queue(join(dir, "q.json")), "b", m), 0);
   assert.ok(existsSync(join(dir, "q.json")));
@@ -381,6 +381,11 @@ test("14-day experiment: 28 posts per platform, every pair of factors balanced, 
     assert.ok(ps.every((p, i) => pools[i % 2].includes(time(p))));
     for (const f of [(p: (typeof ps)[number]) => p.spec.captionKey, (p: (typeof ps)[number]) => p.spec.audio.soundId!, (p: (typeof ps)[number]) => p.spec.countTier!])
       assert.ok(Math.max(...count((p) => `${time(p)}|${f(p)}`).values()) <= 3, "no time of day is tied to one caption, sound or count size");
+    // hashtag sets: all used, even shares, and the title carries exactly that set
+    const kws = loadCaptions()[platform].keywords!;
+    const byKw = ps.reduce((m, p) => m.set(p.keywordSet!, (m.get(p.keywordSet!) ?? 0) + 1), new Map<string, number>());
+    assert.ok(byKw.size === kws.length && spread(byKw) <= 1);
+    assert.ok(ps.every((p) => p.title.endsWith(kws.find((k) => k.id === p.keywordSet)!.tags) && !/\s#\w+.*\s[A-Z]/.test(p.title)));
     // video length: three buckets, even shares, and the rendered length follows the bucket
     const lens = count((p) => p.spec.lengthTier!);
     assert.ok(lens.size === 3 && spread(lens) <= 1);
@@ -404,13 +409,13 @@ test("14-day experiment: 28 posts per platform, every pair of factors balanced, 
   }
   const csv = planCsv(plan).trim().split("\n");
   assert.equal(csv.length, 57);
-  assert.ok(csv[0].includes("template_variant,count_tier,length_tier,duration_sec,final_count"));
+  assert.ok(csv[0].includes("template_variant,count_tier,length_tier,keyword_set,duration_sec,final_count"));
 });
 
 test("results tilt the next batch towards winners but keep exploring", () => {
   const caps = loadCaptions().youtube.captions;
   const mk = (caption: string, views: number, followers: number, i: number) =>
-    ({ platform: "youtube", post_id: "", video_id: `${caption}-${i}`, publish_date: "2026-12-01", caption, audio_id: "a", template_variant: "dashboard", count_tier: "1M", final_count: "", length_tier: "13s", post_time: "11:07", views: String(views), viewed_rate: "", avg_watch_pct: "", followers_gained: String(followers), shares: "", post_url: "", source: "manual" }) as const;
+    ({ platform: "youtube", post_id: "", video_id: `${caption}-${i}`, publish_date: "2026-12-01", caption, audio_id: "a", template_variant: "dashboard", count_tier: "1M", final_count: "", length_tier: "13s", post_time: "11:07", keyword_set: "plain", views: String(views), viewed_rate: "", avg_watch_pct: "", followers_gained: String(followers), shares: "", post_url: "", source: "manual" }) as const;
   const rows = [0, 1, 2].flatMap((i) => [mk(caps[0], 9000, 30, i), mk(caps[1], 1000, 1, i)]);
   const ranked = recommend([...rows], "youtube", "caption", caps, { explore: 0.3, minPosts: 3 });
   const w = Object.fromEntries(ranked.map((r) => [r.option, r.weight]));
@@ -507,6 +512,12 @@ test("media: content-addressed keys, upload then public verification, failures s
 });
 
 // ---------- analytics ledger --------------------------------------------------------
+
+test("weekly trend groups results by calendar week per platform", () => {
+  const mk = (date: string, views: string, rate = "") => ({ ...Object.fromEntries(COLUMNS.map((c) => [c, ""])), platform: "youtube", video_id: date + views, publish_date: date, views, viewed_rate: rate }) as never;
+  const t = weeklyTrend([mk("2026-11-23", "100", "40"), mk("2026-11-29", "300", "50"), mk("2026-11-30", "1000"), mk("2026-12-01", "")]);
+  assert.deepEqual(t.map((w) => [w.week, w.posts, w.views, w.medianViews, w.bestViews, w.avgViewedRate]), [["2026-11-23", 2, 400, 100, 300, 45], ["2026-11-30", 1, 1000, 1000, 1000, null]]);
+});
 
 test("analytics: export from queue, import metrics, per-1k-view comparison", () => {
   const dir = tmp();
