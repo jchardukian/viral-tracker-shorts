@@ -1,3 +1,4 @@
 date,platform,subscribers,views_28d,engaged_views_28d,stayed_to_watch_pct,source
 2026-11-29,youtube,37,4600,1800,41.9,owner screenshot
 2026-12-06,youtube,63,10000,3700,36.2,owner screenshot
+2026-12-06,youtube-7d,63,,,31.8,owner screenshot (7-day window Nov 29-Dec 5)
