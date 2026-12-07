@@ -8,7 +8,7 @@ import { generateTrack, HOOK_FIRST, variationPrompt } from "./audio/generate.ts"
 import { type AudioLibrary, loadLibrary } from "./audio/library.ts";
 import { DIMENSIONS, type ExperimentConfig, recommend } from "./experiment.ts";
 import { enqueueBatch, loadExperiment, loadSchedule, type Manifest, planBatch, planCsv, planSamples, renderOne } from "./pipeline.ts";
-import { type BufferConfig, BufferPublisher, fetchPost, listChannels, reschedulePost } from "./publish/buffer.ts";
+import { type BufferConfig, BufferPublisher, deletePost, fetchPost, listChannels, reschedulePost } from "./publish/buffer.ts";
 import { discoverAccountId, type MediaConfig, mediaConfigFromEnv, uploadVideo, verifyPublicUrl } from "./publish/media.ts";
 import { addDays, zonedIso } from "./publish/schedule.ts";
 import { apportion, design } from "./experiment.ts";
@@ -274,6 +274,32 @@ async function main() {
       const blocked = rows.filter((r) => !r.ok).length;
       console.log(blocked ? `${blocked} check(s) blocking a live publish` : "READY: every check passed");
       if (blocked) process.exit(2);
+    } else if (sub === "cancel") {
+      // Take a not-yet-published batch back out of Buffer so it can be rebuilt. Sent posts are never touched.
+      const batch = flag("batch");
+      if (!batch) throw new Error("queue cancel --batch <id> [--live]");
+      const live = flag("live") === "true";
+      const cfg = live ? bufferConfig() : null;
+      const now = new Date();
+      const targets = queue.items.filter((i) => i.batchId === batch && new Date(i.dueAt) > now && i.published?.status !== "sent");
+      for (const i of targets) {
+        if (live) {
+          if (i.remoteId) {
+            const p = await fetchPost(cfg!, i.remoteId);
+            if (p.status === "sent" || p.status === "sending") {
+              console.log(`keep ${i.videoId}: already ${p.status}`);
+              continue;
+            }
+            await deletePost(cfg!, i.remoteId);
+          }
+          queue.items = queue.items.filter((x) => x !== i);
+          queue.save();
+          const rows = readLedger(LEDGER_PATH).filter((r) => !(r.video_id === i.videoId && r.platform === i.platform && r.views === ""));
+          writeLedger(LEDGER_PATH, rows);
+        }
+        console.log(`${live ? "cancelled" : "would cancel"} ${i.videoId} (${i.dueAt})`);
+      }
+      console.log(`${targets.length} post(s)${live ? "" : " — preview only; add --live"}`);
     } else if (sub === "retime") {
       // Spread already-scheduled posts over the configured posting-time pools, balanced
       // against what each video already is (caption, sound, variant, count size). Videos are untouched.
@@ -505,6 +531,7 @@ async function main() {
   npm run queue -- publish [--live] [--id <videoId>]   dry run unless --live
   npm run queue -- validation [--in 20]    queue one validation post per platform
   npm run queue -- preflight [--batch id]  read-only readiness check
+  npm run queue -- cancel --batch <id> [--live]   remove a not-yet-published batch from Buffer
   npm run queue -- retime --batch <id> [--from date] [--live]   spread scheduled posts over the time pools
   npm run queue -- sync                    fetch what happened to scheduled posts
   npm run queue -- export                  upload-ready package of approved items

@@ -4500,46 +4500,46 @@
       }
     },
     {
-      "key": "0640e0f8870a5d139a941ff2",
+      "key": "0e0f1e43b99a2da39d55a846",
       "videoId": "youtube-2026-12-13-a",
       "batchId": "2026-12-13_7d",
       "platform": "youtube",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/youtube/youtube-2026-12-13-a.mp4",
       "audioMode": "embedded",
-      "caption": "POV: This finally happens to you",
-      "audioId": "trk-phonk-cowbell",
+      "caption": "POV: You used this sound and got {count} subscribers",
+      "audioId": "trk-vocal-drill-check-the-count",
       "variant": "dashboard",
-      "countTier": "1B",
+      "countTier": "5K",
       "lengthTier": "18s",
-      "keywordSet": "plain",
-      "title": "POV: this finally happens to you #shorts",
+      "keywordSet": "viral",
+      "title": "POV: you used this sound #shorts #viral #trending",
       "text": "Growth time-lapse animation. The figures shown are simulated, not live analytics.",
-      "dueAt": "2026-12-13T07:13:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-13-a-0129acdc4a1e.mp4",
+      "dueAt": "2026-12-13T09:41:00-06:00",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-13-a-b2de18c52f1a.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6c768318216fab15024",
+      "remoteId": "6b160c40e64ea5ccb4000447",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.813Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:21.348Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-13-a-0129acdc4a1e.mp4"
+          "at": "2026-12-07T01:30:03.138Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-13-a-b2de18c52f1a.mp4"
         },
         {
-          "at": "2026-12-06T22:50:47.120Z",
+          "at": "2026-12-07T01:30:40.408Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:50:47.755Z",
-          "event": "scheduled as 6b15e6c768318216fab15024"
+          "at": "2026-12-07T01:30:40.964Z",
+          "event": "scheduled as 6b160c40e64ea5ccb4000447"
         }
       ]
     },
@@ -4550,40 +4550,40 @@
       "platform": "youtube",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/youtube/youtube-2026-12-13-b.mp4",
       "audioMode": "embedded",
-      "caption": "Will you subscribe?",
-      "audioId": "trk-vocal-pop-trillion",
+      "caption": "POV: Getting {count} subscribers",
+      "audioId": "trk-phonk-cowbell-2",
       "variant": "dashboard",
-      "countTier": "1B",
-      "lengthTier": "9s",
-      "keywordSet": "small-creator",
-      "title": "Will you subscribe? #shorts #smallyoutuber #newyoutuber",
+      "countTier": "100K",
+      "lengthTier": "13s",
+      "keywordSet": "viral",
+      "title": "POV: getting there #shorts #viral #trending",
       "text": "Growth time-lapse animation. The figures shown are simulated, not live analytics.",
       "dueAt": "2026-12-13T15:26:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-13-b-6b2ae4d28d6b.mp4",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-13-b-9d8b8b57adca.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6c816d4a81b5af75a20",
+      "remoteId": "6b160c4268318216fac60171",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.813Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:22.766Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-13-b-6b2ae4d28d6b.mp4"
+          "at": "2026-12-07T01:30:04.801Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-13-b-9d8b8b57adca.mp4"
         },
         {
-          "at": "2026-12-06T22:50:47.757Z",
+          "at": "2026-12-07T01:30:40.966Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:50:48.348Z",
-          "event": "scheduled as 6b15e6c816d4a81b5af75a20"
+          "at": "2026-12-07T01:30:42.097Z",
+          "event": "scheduled as 6b160c4268318216fac60171"
         }
       ]
     },
@@ -4594,40 +4594,40 @@
       "platform": "youtube",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/youtube/youtube-2026-12-14-a.mp4",
       "audioMode": "embedded",
-      "caption": "POV: You used this sound and got {count} subscribers",
-      "audioId": "trk-vocal-afrobeats-run-it-up",
+      "caption": "Will you subscribe?",
+      "audioId": "trk-vocal-pop-trillion",
       "variant": "dashboard",
-      "countTier": "10K",
-      "lengthTier": "13s",
-      "keywordSet": "growth",
-      "title": "POV: you used this sound #shorts #youtubegrowth #subscribers",
+      "countTier": "100K",
+      "lengthTier": "9s",
+      "keywordSet": "small-creator",
+      "title": "Will you subscribe? #shorts #smallyoutuber #newyoutuber",
       "text": "Growth time-lapse animation. The figures shown are simulated, not live analytics.",
       "dueAt": "2026-12-14T09:41:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-14-a-2f4aa3f92cf8.mp4",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-14-a-c3fb6dfa9f94.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6c816d4a81b5af75a5c",
+      "remoteId": "6b160c42e64ea5ccb4000559",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.813Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:23.577Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-14-a-2f4aa3f92cf8.mp4"
+          "at": "2026-12-07T01:30:06.411Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-14-a-c3fb6dfa9f94.mp4"
         },
         {
-          "at": "2026-12-06T22:50:48.350Z",
+          "at": "2026-12-07T01:30:42.099Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:50:48.783Z",
-          "event": "scheduled as 6b15e6c816d4a81b5af75a5c"
+          "at": "2026-12-07T01:30:43.007Z",
+          "event": "scheduled as 6b160c42e64ea5ccb4000559"
         }
       ]
     },
@@ -4638,40 +4638,40 @@
       "platform": "youtube",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/youtube/youtube-2026-12-14-b.mp4",
       "audioMode": "embedded",
-      "caption": "POV: Your channel finally takes off",
-      "audioId": "trk-vocal-poppunk-blow-up",
+      "caption": "One viral video changes everything",
+      "audioId": "trk-vocal-rnb-numbers",
       "variant": "dashboard",
-      "countTier": "1B",
-      "lengthTier": "13s",
-      "keywordSet": "viral",
-      "title": "POV: Your channel finally takes off #shorts #viral #trending",
+      "countTier": "1K",
+      "lengthTier": "18s",
+      "keywordSet": "growth",
+      "title": "One viral video changes everything #shorts #youtubegrowth #subscribers",
       "text": "Growth time-lapse animation. The figures shown are simulated, not live analytics.",
       "dueAt": "2026-12-14T21:52:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-14-b-4e0c3046dc66.mp4",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-14-b-fee5650f1eae.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6c9e64ea5ccb4eb8314",
+      "remoteId": "6b160c43e64ea5ccb40005a9",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.813Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:24.504Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-14-b-4e0c3046dc66.mp4"
+          "at": "2026-12-07T01:30:07.690Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-14-b-fee5650f1eae.mp4"
         },
         {
-          "at": "2026-12-06T22:50:48.785Z",
+          "at": "2026-12-07T01:30:43.009Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:50:49.300Z",
-          "event": "scheduled as 6b15e6c9e64ea5ccb4eb8314"
+          "at": "2026-12-07T01:30:43.588Z",
+          "event": "scheduled as 6b160c43e64ea5ccb40005a9"
         }
       ]
     },
@@ -4682,260 +4682,260 @@
       "platform": "youtube",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/youtube/youtube-2026-12-15-a.mp4",
       "audioMode": "embedded",
-      "caption": "POV: Getting {count} subscribers",
-      "audioId": "trk-phonk-cowbell-2",
+      "caption": "POV: You wake up and this happened",
+      "audioId": "trk-phonk-cowbell",
       "variant": "dashboard",
       "countTier": "300",
       "lengthTier": "13s",
-      "keywordSet": "small-creator",
-      "title": "POV: getting there #shorts #smallyoutuber #newyoutuber",
+      "keywordSet": "plain",
+      "title": "POV: you wake up and this happened #shorts",
       "text": "Growth time-lapse animation. The figures shown are simulated, not live analytics.",
       "dueAt": "2026-12-15T07:13:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-15-a-f1f693cb02de.mp4",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-15-a-192b8a56c083.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6c9e73672f5f7c88db5",
+      "remoteId": "6b160c44e64ea5ccb4000686",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.813Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:25.343Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-15-a-f1f693cb02de.mp4"
+          "at": "2026-12-07T01:30:09.130Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-15-a-192b8a56c083.mp4"
         },
         {
-          "at": "2026-12-06T22:50:49.302Z",
+          "at": "2026-12-07T01:30:43.590Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:50:49.815Z",
-          "event": "scheduled as 6b15e6c9e73672f5f7c88db5"
+          "at": "2026-12-07T01:30:44.368Z",
+          "event": "scheduled as 6b160c44e64ea5ccb4000686"
         }
       ]
     },
     {
-      "key": "0f236aa39d780fd78ab32171",
+      "key": "57c3d2afa4d5de48e2236d39",
       "videoId": "youtube-2026-12-15-b",
       "batchId": "2026-12-13_7d",
       "platform": "youtube",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/youtube/youtube-2026-12-15-b.mp4",
       "audioMode": "embedded",
-      "caption": "POV: This finally happens to you",
-      "audioId": "trk-vocal-edm-wake-up",
+      "caption": "Use this song to go viral",
+      "audioId": "trk-vocal-trap-chant",
       "variant": "dashboard",
-      "countTier": "100K",
+      "countTier": "10K",
       "lengthTier": "9s",
       "keywordSet": "viral",
-      "title": "POV: this finally happens to you #shorts #viral #trending",
+      "title": "Use this song to go viral #shorts #viral #trending",
       "text": "Growth time-lapse animation. The figures shown are simulated, not live analytics.",
-      "dueAt": "2026-12-15T15:26:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-15-b-66af727a1c41.mp4",
+      "dueAt": "2026-12-15T21:52:00-06:00",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-15-b-5ad2653c41e8.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6ca16d4a81b5af75acc",
+      "remoteId": "6b160c45ae5ec0475a86afdf",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.813Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:26.184Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-15-b-66af727a1c41.mp4"
+          "at": "2026-12-07T01:30:10.460Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-15-b-5ad2653c41e8.mp4"
         },
         {
-          "at": "2026-12-06T22:50:49.817Z",
+          "at": "2026-12-07T01:30:44.370Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:50:50.301Z",
-          "event": "scheduled as 6b15e6ca16d4a81b5af75acc"
+          "at": "2026-12-07T01:30:45.280Z",
+          "event": "scheduled as 6b160c45ae5ec0475a86afdf"
         }
       ]
     },
     {
-      "key": "12cc57ce6c666b33ff3f4534",
+      "key": "1a970e8c90731bdfc00bcb5d",
       "videoId": "youtube-2026-12-16-a",
       "batchId": "2026-12-13_7d",
       "platform": "youtube",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/youtube/youtube-2026-12-16-a.mp4",
       "audioMode": "embedded",
+      "caption": "POV: Your channel finally takes off",
+      "audioId": "trk-vocal-poppunk-blow-up",
+      "variant": "dashboard",
+      "countTier": "100K",
+      "lengthTier": "18s",
+      "keywordSet": "plain",
+      "title": "POV: Your channel finally takes off #shorts",
+      "text": "Growth time-lapse animation. The figures shown are simulated, not live analytics.",
+      "dueAt": "2026-12-16T11:07:00-06:00",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-16-a-e4f01ba08af0.mp4",
+      "status": "scheduled",
+      "attempts": 1,
+      "remoteId": "6b160c45e73672f5f7dcd813",
+      "lastError": null,
+      "history": [
+        {
+          "at": "2026-12-07T01:29:51.813Z",
+          "event": "queued (pending approval)"
+        },
+        {
+          "at": "2026-12-07T01:29:59.338Z",
+          "event": "approved"
+        },
+        {
+          "at": "2026-12-07T01:30:12.303Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-16-a-e4f01ba08af0.mp4"
+        },
+        {
+          "at": "2026-12-07T01:30:45.281Z",
+          "event": "attempt 1 via buffer"
+        },
+        {
+          "at": "2026-12-07T01:30:45.926Z",
+          "event": "scheduled as 6b160c45e73672f5f7dcd813"
+        }
+      ]
+    },
+    {
+      "key": "795770aca1e9b101ecb54279",
+      "videoId": "youtube-2026-12-16-b",
+      "batchId": "2026-12-13_7d",
+      "platform": "youtube",
+      "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/youtube/youtube-2026-12-16-b.mp4",
+      "audioMode": "embedded",
       "caption": "Will you subscribe?",
-      "audioId": "trk-hyperpop",
+      "audioId": "trk-feelgood-pop",
       "variant": "dashboard",
       "countTier": "300",
       "lengthTier": "18s",
       "keywordSet": "viral",
       "title": "Will you subscribe? #shorts #viral #trending",
       "text": "Growth time-lapse animation. The figures shown are simulated, not live analytics.",
-      "dueAt": "2026-12-16T09:41:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-16-a-2b5615a6ade1.mp4",
+      "dueAt": "2026-12-16T18:23:00-06:00",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-16-b-6de85e5d8967.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6cae73672f5f7c88e07",
+      "remoteId": "6b160c4668318216fac60488",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.813Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:27.273Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-16-a-2b5615a6ade1.mp4"
+          "at": "2026-12-07T01:30:13.910Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-16-b-6de85e5d8967.mp4"
         },
         {
-          "at": "2026-12-06T22:50:50.303Z",
+          "at": "2026-12-07T01:30:45.928Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:50:50.855Z",
-          "event": "scheduled as 6b15e6cae73672f5f7c88e07"
+          "at": "2026-12-07T01:30:46.498Z",
+          "event": "scheduled as 6b160c4668318216fac60488"
         }
       ]
     },
     {
-      "key": "099ff5bbe1a97a5b65a41fa4",
-      "videoId": "youtube-2026-12-16-b",
-      "batchId": "2026-12-13_7d",
-      "platform": "youtube",
-      "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/youtube/youtube-2026-12-16-b.mp4",
-      "audioMode": "embedded",
-      "caption": "POV: You used this sound and got {count} subscribers",
-      "audioId": "trk-feelgood-pop",
-      "variant": "dashboard",
-      "countTier": "1M",
-      "lengthTier": "18s",
-      "keywordSet": "small-creator",
-      "title": "POV: you used this sound #shorts #smallyoutuber #newyoutuber",
-      "text": "Growth time-lapse animation. The figures shown are simulated, not live analytics.",
-      "dueAt": "2026-12-16T15:26:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-16-b-8da0a471acf5.mp4",
-      "status": "scheduled",
-      "attempts": 1,
-      "remoteId": "6b15e6cbe154bdb5d42856fa",
-      "lastError": null,
-      "history": [
-        {
-          "at": "2026-12-06T22:50:19.227Z",
-          "event": "queued (pending approval)"
-        },
-        {
-          "at": "2026-12-06T22:50:19.229Z",
-          "event": "approved"
-        },
-        {
-          "at": "2026-12-06T22:50:28.057Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-16-b-8da0a471acf5.mp4"
-        },
-        {
-          "at": "2026-12-06T22:50:50.856Z",
-          "event": "attempt 1 via buffer"
-        },
-        {
-          "at": "2026-12-06T22:50:51.305Z",
-          "event": "scheduled as 6b15e6cbe154bdb5d42856fa"
-        }
-      ]
-    },
-    {
-      "key": "5375b4347df57cd054e48fa9",
+      "key": "d224ca883f4e9b4fdd965ed6",
       "videoId": "youtube-2026-12-17-a",
       "batchId": "2026-12-13_7d",
       "platform": "youtube",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/youtube/youtube-2026-12-17-a.mp4",
       "audioMode": "embedded",
-      "caption": "POV: Your channel finally takes off",
-      "audioId": "trk-vocal-trap-chant",
+      "caption": "POV: This finally happens to you",
+      "audioId": "trk-hype-trap",
       "variant": "dashboard",
-      "countTier": "1M",
-      "lengthTier": "9s",
+      "countTier": "10K",
+      "lengthTier": "13s",
       "keywordSet": "growth",
-      "title": "POV: Your channel finally takes off #shorts #youtubegrowth #subscribers",
+      "title": "POV: this finally happens to you #shorts #youtubegrowth #subscribers",
       "text": "Growth time-lapse animation. The figures shown are simulated, not live analytics.",
-      "dueAt": "2026-12-17T07:13:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-17-a-e2f92b10cb28.mp4",
+      "dueAt": "2026-12-17T09:41:00-06:00",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-17-a-070fb1ec8a2d.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6cbae5ec0475a71a007",
+      "remoteId": "6b160c4716d4a81b5a0c607d",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.813Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:28.828Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-17-a-e2f92b10cb28.mp4"
+          "at": "2026-12-07T01:30:15.193Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-17-a-070fb1ec8a2d.mp4"
         },
         {
-          "at": "2026-12-06T22:50:51.307Z",
+          "at": "2026-12-07T01:30:46.500Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:50:52.051Z",
-          "event": "scheduled as 6b15e6cbae5ec0475a71a007"
+          "at": "2026-12-07T01:30:47.217Z",
+          "event": "scheduled as 6b160c4716d4a81b5a0c607d"
         }
       ]
     },
     {
-      "key": "4358e6e64134891084309850",
+      "key": "fd3d7ebd33b42b74a6979720",
       "videoId": "youtube-2026-12-17-b",
       "batchId": "2026-12-13_7d",
       "platform": "youtube",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/youtube/youtube-2026-12-17-b.mp4",
       "audioMode": "embedded",
-      "caption": "Use this song to go viral",
-      "audioId": "trk-vocal-kpop-oh-my",
+      "caption": "POV: Your channel finally takes off",
+      "audioId": "trk-vocal-edm-wake-up",
       "variant": "dashboard",
-      "countTier": "300",
+      "countTier": "5K",
       "lengthTier": "13s",
-      "keywordSet": "plain",
-      "title": "Use this song to go viral #shorts",
+      "keywordSet": "small-creator",
+      "title": "POV: Your channel finally takes off #shorts #smallyoutuber #newyoutuber",
       "text": "Growth time-lapse animation. The figures shown are simulated, not live analytics.",
-      "dueAt": "2026-12-17T15:26:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-17-b-71011de615da.mp4",
+      "dueAt": "2026-12-17T21:52:00-06:00",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-17-b-59c7f81cb532.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6cce73672f5f7c88e7d",
+      "remoteId": "6b160c47e64ea5ccb4000839",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.813Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:29.890Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-17-b-71011de615da.mp4"
+          "at": "2026-12-07T01:30:16.172Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-17-b-59c7f81cb532.mp4"
         },
         {
-          "at": "2026-12-06T22:50:52.052Z",
+          "at": "2026-12-07T01:30:47.219Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:50:52.586Z",
-          "event": "scheduled as 6b15e6cce73672f5f7c88e7d"
+          "at": "2026-12-07T01:30:47.816Z",
+          "event": "scheduled as 6b160c47e64ea5ccb4000839"
         }
       ]
     },
@@ -4946,216 +4946,216 @@
       "platform": "youtube",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/youtube/youtube-2026-12-18-a.mp4",
       "audioMode": "embedded",
-      "caption": "Imagine waking up to this",
-      "audioId": "trk-vocal-drill-check-the-count",
+      "caption": "POV: Getting {count} subscribers",
+      "audioId": "trk-vocal-kpop-oh-my",
       "variant": "dashboard",
-      "countTier": "10K",
-      "lengthTier": "18s",
-      "keywordSet": "viral",
-      "title": "Imagine waking up to this #shorts #viral #trending",
+      "countTier": "300",
+      "lengthTier": "9s",
+      "keywordSet": "growth",
+      "title": "POV: getting there #shorts #youtubegrowth #subscribers",
       "text": "Growth time-lapse animation. The figures shown are simulated, not live analytics.",
       "dueAt": "2026-12-18T11:07:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-18-a-6e82615a6255.mp4",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-18-a-a317255794de.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6cdae5ec0475a71a0c5",
+      "remoteId": "6b160c48e73672f5f7dcd89c",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.813Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:30.661Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-18-a-6e82615a6255.mp4"
+          "at": "2026-12-07T01:30:17.451Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-18-a-a317255794de.mp4"
         },
         {
-          "at": "2026-12-06T22:50:52.588Z",
+          "at": "2026-12-07T01:30:47.818Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:50:53.122Z",
-          "event": "scheduled as 6b15e6cdae5ec0475a71a0c5"
+          "at": "2026-12-07T01:30:48.358Z",
+          "event": "scheduled as 6b160c48e73672f5f7dcd89c"
         }
       ]
     },
     {
-      "key": "88a8d7ae93a9f4f9a84ec25c",
+      "key": "1b17e00ffbf2cff284d4122e",
       "videoId": "youtube-2026-12-18-b",
       "batchId": "2026-12-13_7d",
       "platform": "youtube",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/youtube/youtube-2026-12-18-b.mp4",
       "audioMode": "embedded",
-      "caption": "POV: Getting {count} subscribers",
-      "audioId": "trk-vocal-rnb-numbers",
+      "caption": "POV: You wake up and this happened",
+      "audioId": "trk-jersey-club",
       "variant": "dashboard",
-      "countTier": "100K",
+      "countTier": "10K",
       "lengthTier": "18s",
-      "keywordSet": "growth",
-      "title": "POV: getting there #shorts #youtubegrowth #subscribers",
+      "keywordSet": "small-creator",
+      "title": "POV: you wake up and this happened #shorts #smallyoutuber #newyoutuber",
       "text": "Growth time-lapse animation. The figures shown are simulated, not live analytics.",
-      "dueAt": "2026-12-18T21:52:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-18-b-7672a7d6d573.mp4",
+      "dueAt": "2026-12-18T15:26:00-06:00",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-18-b-fcfe813a8547.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6cde154bdb5d428583e",
+      "remoteId": "6b160c4968318216fac60844",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.813Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:31.483Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-18-b-7672a7d6d573.mp4"
+          "at": "2026-12-07T01:30:18.531Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-18-b-fcfe813a8547.mp4"
         },
         {
-          "at": "2026-12-06T22:50:53.124Z",
+          "at": "2026-12-07T01:30:48.360Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:50:53.766Z",
-          "event": "scheduled as 6b15e6cde154bdb5d428583e"
+          "at": "2026-12-07T01:30:49.321Z",
+          "event": "scheduled as 6b160c4968318216fac60844"
         }
       ]
     },
     {
-      "key": "7163413fe909d09925d99f89",
+      "key": "13e32697ca7547cfbd08560e",
       "videoId": "youtube-2026-12-19-a",
       "batchId": "2026-12-13_7d",
       "platform": "youtube",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/youtube/youtube-2026-12-19-a.mp4",
       "audioMode": "embedded",
-      "caption": "Use this song to go viral",
-      "audioId": "trk-hype-trap",
+      "caption": "Imagine waking up to this",
+      "audioId": "trk-hyperpop",
       "variant": "dashboard",
-      "countTier": "100K",
+      "countTier": "1K",
       "lengthTier": "9s",
       "keywordSet": "small-creator",
-      "title": "Use this song to go viral #shorts #smallyoutuber #newyoutuber",
+      "title": "Imagine waking up to this #shorts #smallyoutuber #newyoutuber",
       "text": "Growth time-lapse animation. The figures shown are simulated, not live analytics.",
-      "dueAt": "2026-12-19T09:41:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-19-a-91fbefd50f7a.mp4",
+      "dueAt": "2026-12-19T07:13:00-06:00",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-19-a-03f06d927add.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6cee64ea5ccb4eb86d0",
+      "remoteId": "6b160c4968318216fac608d4",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.813Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:32.301Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-19-a-91fbefd50f7a.mp4"
+          "at": "2026-12-07T01:30:19.277Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-19-a-03f06d927add.mp4"
         },
         {
-          "at": "2026-12-06T22:50:53.767Z",
+          "at": "2026-12-07T01:30:49.322Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:50:54.291Z",
-          "event": "scheduled as 6b15e6cee64ea5ccb4eb86d0"
+          "at": "2026-12-07T01:30:49.907Z",
+          "event": "scheduled as 6b160c4968318216fac608d4"
         }
       ]
     },
     {
-      "key": "259360d48518d5a0f27be6d6",
+      "key": "d22bfe2b4c9d05accc1c4c77",
       "videoId": "youtube-2026-12-19-b",
       "batchId": "2026-12-13_7d",
       "platform": "youtube",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/youtube/youtube-2026-12-19-b.mp4",
       "audioMode": "embedded",
-      "caption": "One viral video changes everything",
-      "audioId": "trk-jersey-club",
+      "caption": "POV: This finally happens to you",
+      "audioId": "trk-vocal-afrobeats-run-it-up",
       "variant": "dashboard",
-      "countTier": "10K",
+      "countTier": "5K",
       "lengthTier": "9s",
       "keywordSet": "plain",
-      "title": "One viral video changes everything #shorts",
+      "title": "POV: this finally happens to you #shorts",
       "text": "Growth time-lapse animation. The figures shown are simulated, not live analytics.",
-      "dueAt": "2026-12-19T18:23:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-19-b-ed79d3aefb37.mp4",
+      "dueAt": "2026-12-19T15:26:00-06:00",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-19-b-ca6a94713daf.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6cee64ea5ccb4eb871e",
+      "remoteId": "6b160c4a68318216fac60945",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.813Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:33.045Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-19-b-ed79d3aefb37.mp4"
+          "at": "2026-12-07T01:30:20.169Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/youtube-2026-12-19-b-ca6a94713daf.mp4"
         },
         {
-          "at": "2026-12-06T22:50:54.293Z",
+          "at": "2026-12-07T01:30:49.908Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:50:54.770Z",
-          "event": "scheduled as 6b15e6cee64ea5ccb4eb871e"
+          "at": "2026-12-07T01:30:50.539Z",
+          "event": "scheduled as 6b160c4a68318216fac60945"
         }
       ]
     },
     {
-      "key": "8db0dc75b38de71a47cce2ed",
+      "key": "a5c9cb1b070e6d5a17a15e2b",
       "videoId": "tiktok-2026-12-13-a",
       "batchId": "2026-12-13_7d",
       "platform": "tiktok",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/tiktok/tiktok-2026-12-13-a.mp4",
       "audioMode": "embedded",
-      "caption": "Will you follow?",
-      "audioId": "trk-vocal-drill-check-the-count",
+      "caption": "POV: You wake up and this happened",
+      "audioId": "trk-vocal-afrobeats-run-it-up",
       "variant": "analytics",
-      "countTier": "1B",
+      "countTier": "5K",
       "lengthTier": "9s",
       "keywordSet": "viral",
-      "title": "will you follow? #fyp #viral #trending",
+      "title": "POV: you wake up and this happened #fyp #viral #trending",
       "text": "growth time-lapse animation · simulated numbers",
-      "dueAt": "2026-12-13T12:11:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-13-a-216d821d2443.mp4",
+      "dueAt": "2026-12-13T07:47:00-06:00",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-13-a-b1caed77505f.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6cfe73672f5f7c8903e",
+      "remoteId": "6b160c4be64ea5ccb4000a16",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.814Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:33.779Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-13-a-216d821d2443.mp4"
+          "at": "2026-12-07T01:30:21.421Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-13-a-b1caed77505f.mp4"
         },
         {
-          "at": "2026-12-06T22:50:54.772Z",
+          "at": "2026-12-07T01:30:50.540Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:50:55.459Z",
-          "event": "scheduled as 6b15e6cfe73672f5f7c8903e"
+          "at": "2026-12-07T01:30:51.110Z",
+          "event": "scheduled as 6b160c4be64ea5ccb4000a16"
         }
       ]
     },
@@ -5166,40 +5166,40 @@
       "platform": "tiktok",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/tiktok/tiktok-2026-12-13-b.mp4",
       "audioMode": "embedded",
-      "caption": "POV: You used this sound and got {count} followers",
-      "audioId": "trk-vocal-poppunk-blow-up",
+      "caption": "POV: Getting {count} followers",
+      "audioId": "trk-vocal-drill-check-the-count",
       "variant": "analytics",
-      "countTier": "100K",
+      "countTier": "5K",
       "lengthTier": "13s",
-      "keywordSet": "small-creator",
-      "title": "POV: you used this sound #fyp #smallcreator #newcreator",
+      "keywordSet": "plain",
+      "title": "POV: getting there #fyp",
       "text": "growth time-lapse animation · simulated numbers",
       "dueAt": "2026-12-13T19:37:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-13-b-f5a325470535.mp4",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-13-b-eafac7604d71.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6cfe154bdb5d428592b",
+      "remoteId": "6b160c4bc706e62d561c17dd",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.814Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:34.852Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-13-b-f5a325470535.mp4"
+          "at": "2026-12-07T01:30:22.620Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-13-b-eafac7604d71.mp4"
         },
         {
-          "at": "2026-12-06T22:50:55.460Z",
+          "at": "2026-12-07T01:30:51.112Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:50:55.943Z",
-          "event": "scheduled as 6b15e6cfe154bdb5d428592b"
+          "at": "2026-12-07T01:30:51.658Z",
+          "event": "scheduled as 6b160c4bc706e62d561c17dd"
         }
       ]
     },
@@ -5210,128 +5210,128 @@
       "platform": "tiktok",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/tiktok/tiktok-2026-12-14-a.mp4",
       "audioMode": "embedded",
-      "caption": "POV: This finally happens to you",
-      "audioId": "trk-phonk-cowbell-2",
-      "variant": "analytics",
+      "caption": "POV: Getting {count} followers",
+      "audioId": "trk-vocal-trap-chant",
+      "variant": "profile",
       "countTier": "100K",
       "lengthTier": "9s",
-      "keywordSet": "growth",
-      "title": "POV: this finally happens to you #fyp #growth #followers",
+      "keywordSet": "small-creator",
+      "title": "POV: getting there #fyp #smallcreator #newcreator",
       "text": "growth time-lapse animation · simulated numbers",
       "dueAt": "2026-12-14T10:19:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-14-a-7204d01defe9.mp4",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-14-a-a25e7a23b434.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6d016d4a81b5af75f25",
+      "remoteId": "6b160c4cae5ec0475a86b43c",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.814Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:35.925Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-14-a-7204d01defe9.mp4"
+          "at": "2026-12-07T01:30:23.843Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-14-a-a25e7a23b434.mp4"
         },
         {
-          "at": "2026-12-06T22:50:55.945Z",
+          "at": "2026-12-07T01:30:51.659Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:50:56.453Z",
-          "event": "scheduled as 6b15e6d016d4a81b5af75f25"
+          "at": "2026-12-07T01:30:52.350Z",
+          "event": "scheduled as 6b160c4cae5ec0475a86b43c"
         }
       ]
     },
     {
-      "key": "893c4a1121df2af276776ab4",
+      "key": "194f8d7b0ed642118a3bb2a8",
       "videoId": "tiktok-2026-12-14-b",
       "batchId": "2026-12-13_7d",
       "platform": "tiktok",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/tiktok/tiktok-2026-12-14-b.mp4",
       "audioMode": "embedded",
-      "caption": "POV: Your TikTok finally blows up",
-      "audioId": "trk-vocal-edm-wake-up",
+      "caption": "Imagine opening TikTok to this",
+      "audioId": "trk-funk-house",
       "variant": "analytics",
-      "countTier": "1M",
+      "countTier": "10K",
       "lengthTier": "9s",
-      "keywordSet": "small-creator",
-      "title": "POV: your TikTok finally blows up #fyp #smallcreator #newcreator",
+      "keywordSet": "growth",
+      "title": "imagine opening TikTok to this #fyp #growth #followers",
       "text": "growth time-lapse animation · simulated numbers",
-      "dueAt": "2026-12-14T16:08:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-14-b-86c504320847.mp4",
+      "dueAt": "2026-12-14T22:14:00-06:00",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-14-b-d75fd4464b7b.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6d0ae5ec0475a71a2e5",
+      "remoteId": "6b160c4cae5ec0475a86b4db",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.814Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:37.118Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-14-b-86c504320847.mp4"
+          "at": "2026-12-07T01:30:24.768Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-14-b-d75fd4464b7b.mp4"
         },
         {
-          "at": "2026-12-06T22:50:56.455Z",
+          "at": "2026-12-07T01:30:52.351Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:50:56.991Z",
-          "event": "scheduled as 6b15e6d0ae5ec0475a71a2e5"
+          "at": "2026-12-07T01:30:53.019Z",
+          "event": "scheduled as 6b160c4cae5ec0475a86b4db"
         }
       ]
     },
     {
-      "key": "e6af4c680da27a31fd42bd83",
+      "key": "496793918ed05030841bc6bd",
       "videoId": "tiktok-2026-12-15-a",
       "batchId": "2026-12-13_7d",
       "platform": "tiktok",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/tiktok/tiktok-2026-12-15-a.mp4",
       "audioMode": "embedded",
-      "caption": "The follower growth everyone wants",
-      "audioId": "trk-phonk-cowbell",
+      "caption": "Will you follow?",
+      "audioId": "trk-vocal-pop-trillion",
       "variant": "analytics",
-      "countTier": "10K",
+      "countTier": "300",
       "lengthTier": "18s",
-      "keywordSet": "plain",
-      "title": "the follower growth everyone wants #fyp",
+      "keywordSet": "growth",
+      "title": "will you follow? #fyp #growth #followers",
       "text": "growth time-lapse animation · simulated numbers",
-      "dueAt": "2026-12-15T07:47:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-15-a-1dc75ca5c777.mp4",
+      "dueAt": "2026-12-15T10:19:00-06:00",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-15-a-6b410c202bdb.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6d1ae5ec0475a71a30e",
+      "remoteId": "6b160c4de64ea5ccb4000aee",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.814Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:38.042Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-15-a-1dc75ca5c777.mp4"
+          "at": "2026-12-07T01:30:25.900Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-15-a-6b410c202bdb.mp4"
         },
         {
-          "at": "2026-12-06T22:50:56.993Z",
+          "at": "2026-12-07T01:30:53.021Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:50:57.421Z",
-          "event": "scheduled as 6b15e6d1ae5ec0475a71a30e"
+          "at": "2026-12-07T01:30:53.557Z",
+          "event": "scheduled as 6b160c4de64ea5ccb4000aee"
         }
       ]
     },
@@ -5342,84 +5342,84 @@
       "platform": "tiktok",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/tiktok/tiktok-2026-12-15-b.mp4",
       "audioMode": "embedded",
-      "caption": "Will you follow?",
-      "audioId": "trk-vocal-trap-chant",
+      "caption": "Use this sound to go viral",
+      "audioId": "trk-hype-trap",
       "variant": "profile",
-      "countTier": "10K",
+      "countTier": "300",
       "lengthTier": "13s",
-      "keywordSet": "growth",
-      "title": "will you follow? #fyp #growth #followers",
+      "keywordSet": "viral",
+      "title": "use this sound to go viral #fyp #viral #trending",
       "text": "growth time-lapse animation · simulated numbers",
       "dueAt": "2026-12-15T16:08:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-15-b-0ef9abbc28ef.mp4",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-15-b-b2addad613de.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6d1e64ea5ccb4eb88b0",
+      "remoteId": "6b160c4ee64ea5ccb4000b4e",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.814Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:39.158Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-15-b-0ef9abbc28ef.mp4"
+          "at": "2026-12-07T01:30:26.806Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-15-b-b2addad613de.mp4"
         },
         {
-          "at": "2026-12-06T22:50:57.422Z",
+          "at": "2026-12-07T01:30:53.558Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:50:57.953Z",
-          "event": "scheduled as 6b15e6d1e64ea5ccb4eb88b0"
+          "at": "2026-12-07T01:30:54.181Z",
+          "event": "scheduled as 6b160c4ee64ea5ccb4000b4e"
         }
       ]
     },
     {
-      "key": "f4d13c6dca9ff1c60d533e03",
+      "key": "d92c8a1f134939c95857779e",
       "videoId": "tiktok-2026-12-16-a",
       "batchId": "2026-12-13_7d",
       "platform": "tiktok",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/tiktok/tiktok-2026-12-16-a.mp4",
       "audioMode": "embedded",
       "caption": "POV: This finally happens to you",
-      "audioId": "trk-hype-trap",
-      "variant": "profile",
-      "countTier": "300",
-      "lengthTier": "18s",
-      "keywordSet": "small-creator",
-      "title": "POV: this finally happens to you #fyp #smallcreator #newcreator",
+      "audioId": "trk-vocal-kpop-oh-my",
+      "variant": "analytics",
+      "countTier": "1K",
+      "lengthTier": "9s",
+      "keywordSet": "plain",
+      "title": "POV: this finally happens to you #fyp",
       "text": "growth time-lapse animation · simulated numbers",
-      "dueAt": "2026-12-16T12:11:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-16-a-f4915b4d7fc6.mp4",
+      "dueAt": "2026-12-16T10:19:00-06:00",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-16-a-bf66c2a52817.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6d2e154bdb5d4285b6a",
+      "remoteId": "6b160c4ec706e62d561c1929",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.814Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:40.250Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-16-a-f4915b4d7fc6.mp4"
+          "at": "2026-12-07T01:30:27.819Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-16-a-bf66c2a52817.mp4"
         },
         {
-          "at": "2026-12-06T22:50:57.955Z",
+          "at": "2026-12-07T01:30:54.183Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:50:58.883Z",
-          "event": "scheduled as 6b15e6d2e154bdb5d4285b6a"
+          "at": "2026-12-07T01:30:54.735Z",
+          "event": "scheduled as 6b160c4ec706e62d561c1929"
         }
       ]
     },
@@ -5430,40 +5430,40 @@
       "platform": "tiktok",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/tiktok/tiktok-2026-12-16-b.mp4",
       "audioMode": "embedded",
-      "caption": "Imagine opening TikTok to this",
-      "audioId": "trk-vocal-kpop-oh-my",
+      "caption": "The follower growth everyone wants",
+      "audioId": "trk-feelgood-pop",
       "variant": "profile",
-      "countTier": "100K",
-      "lengthTier": "9s",
-      "keywordSet": "plain",
-      "title": "imagine opening TikTok to this #fyp",
+      "countTier": "5K",
+      "lengthTier": "18s",
+      "keywordSet": "small-creator",
+      "title": "the follower growth everyone wants #fyp #smallcreator #newcreator",
       "text": "growth time-lapse animation · simulated numbers",
       "dueAt": "2026-12-16T22:14:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-16-b-265616c668c2.mp4",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-16-b-7700b89bcca9.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6d3e73672f5f7c891e3",
+      "remoteId": "6b160c4fe73672f5f7dcdae8",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.814Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:41.163Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-16-b-265616c668c2.mp4"
+          "at": "2026-12-07T01:30:28.780Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-16-b-7700b89bcca9.mp4"
         },
         {
-          "at": "2026-12-06T22:50:58.886Z",
+          "at": "2026-12-07T01:30:54.737Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:50:59.385Z",
-          "event": "scheduled as 6b15e6d3e73672f5f7c891e3"
+          "at": "2026-12-07T01:30:55.405Z",
+          "event": "scheduled as 6b160c4fe73672f5f7dcdae8"
         }
       ]
     },
@@ -5474,40 +5474,40 @@
       "platform": "tiktok",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/tiktok/tiktok-2026-12-17-a.mp4",
       "audioMode": "embedded",
-      "caption": "POV: Getting {count} followers",
-      "audioId": "trk-funk-house",
+      "caption": "POV: This finally happens to you",
+      "audioId": "trk-vocal-rnb-numbers",
       "variant": "profile",
-      "countTier": "1B",
+      "countTier": "100K",
       "lengthTier": "13s",
-      "keywordSet": "small-creator",
-      "title": "POV: getting there #fyp #smallcreator #newcreator",
+      "keywordSet": "growth",
+      "title": "POV: this finally happens to you #fyp #growth #followers",
       "text": "growth time-lapse animation · simulated numbers",
       "dueAt": "2026-12-17T07:47:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-17-a-5ed3b3ded1a3.mp4",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-17-a-4104fc8c098e.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6d368318216fab1588f",
+      "remoteId": "6b160c50ae5ec0475a86b611",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.814Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:42.317Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-17-a-5ed3b3ded1a3.mp4"
+          "at": "2026-12-07T01:30:30.115Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-17-a-4104fc8c098e.mp4"
         },
         {
-          "at": "2026-12-06T22:50:59.387Z",
+          "at": "2026-12-07T01:30:55.407Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:50:59.981Z",
-          "event": "scheduled as 6b15e6d368318216fab1588f"
+          "at": "2026-12-07T01:30:56.230Z",
+          "event": "scheduled as 6b160c50ae5ec0475a86b611"
         }
       ]
     },
@@ -5518,84 +5518,84 @@
       "platform": "tiktok",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/tiktok/tiktok-2026-12-17-b.mp4",
       "audioMode": "embedded",
-      "caption": "The follower growth everyone wants",
-      "audioId": "trk-feelgood-pop",
+      "caption": "Will you follow?",
+      "audioId": "trk-vocal-poppunk-blow-up",
       "variant": "profile",
-      "countTier": "300",
+      "countTier": "1K",
       "lengthTier": "9s",
       "keywordSet": "viral",
-      "title": "the follower growth everyone wants #fyp #viral #trending",
+      "title": "will you follow? #fyp #viral #trending",
       "text": "growth time-lapse animation · simulated numbers",
       "dueAt": "2026-12-17T19:37:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-17-b-03ec3e7cc43b.mp4",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-17-b-4f854e15c2b3.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6d416d4a81b5af761d9",
+      "remoteId": "6b160c5068318216fac60bdd",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.814Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:43.223Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-17-b-03ec3e7cc43b.mp4"
+          "at": "2026-12-07T01:30:30.888Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-17-b-4f854e15c2b3.mp4"
         },
         {
-          "at": "2026-12-06T22:50:59.983Z",
+          "at": "2026-12-07T01:30:56.231Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:51:00.587Z",
-          "event": "scheduled as 6b15e6d416d4a81b5af761d9"
+          "at": "2026-12-07T01:30:57.107Z",
+          "event": "scheduled as 6b160c5068318216fac60bdd"
         }
       ]
     },
     {
-      "key": "e1926d80e09e5b6ecfd973f3",
+      "key": "1425479a7506e45f0345baf8",
       "videoId": "tiktok-2026-12-18-a",
       "batchId": "2026-12-13_7d",
       "platform": "tiktok",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/tiktok/tiktok-2026-12-18-a.mp4",
       "audioMode": "embedded",
-      "caption": "Use this sound to go viral",
-      "audioId": "trk-vocal-rnb-numbers",
+      "caption": "POV: Your TikTok finally blows up",
+      "audioId": "trk-phonk-cowbell-2",
       "variant": "analytics",
       "countTier": "300",
       "lengthTier": "13s",
-      "keywordSet": "plain",
-      "title": "use this sound to go viral #fyp",
+      "keywordSet": "small-creator",
+      "title": "POV: your TikTok finally blows up #fyp #smallcreator #newcreator",
       "text": "growth time-lapse animation · simulated numbers",
-      "dueAt": "2026-12-18T10:19:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-18-a-81253fd84693.mp4",
+      "dueAt": "2026-12-18T12:11:00-06:00",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-18-a-3402de6015fc.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6d568318216fab1595b",
+      "remoteId": "6b160c52ae5ec0475a86b729",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.814Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:44.347Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-18-a-81253fd84693.mp4"
+          "at": "2026-12-07T01:30:31.854Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-18-a-3402de6015fc.mp4"
         },
         {
-          "at": "2026-12-06T22:51:00.589Z",
+          "at": "2026-12-07T01:30:57.108Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:51:01.137Z",
-          "event": "scheduled as 6b15e6d568318216fab1595b"
+          "at": "2026-12-07T01:30:58.672Z",
+          "event": "scheduled as 6b160c52ae5ec0475a86b729"
         }
       ]
     },
@@ -5607,44 +5607,44 @@
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/tiktok/tiktok-2026-12-18-b.mp4",
       "audioMode": "embedded",
       "caption": "POV: This finally happens to you",
-      "audioId": "trk-vocal-pop-trillion",
+      "audioId": "trk-phonk-cowbell",
       "variant": "analytics",
-      "countTier": "1B",
+      "countTier": "100K",
       "lengthTier": "18s",
       "keywordSet": "viral",
       "title": "POV: this finally happens to you #fyp #viral #trending",
       "text": "growth time-lapse animation · simulated numbers",
       "dueAt": "2026-12-18T19:37:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-18-b-65f0ee30ae64.mp4",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-18-b-8095d3afb73d.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6d5e64ea5ccb4eb8bdc",
+      "remoteId": "6b160c53c706e62d561c1e49",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.814Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:45.352Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-18-b-65f0ee30ae64.mp4"
+          "at": "2026-12-07T01:30:32.797Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-18-b-8095d3afb73d.mp4"
         },
         {
-          "at": "2026-12-06T22:51:01.141Z",
+          "at": "2026-12-07T01:30:58.673Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:51:01.859Z",
-          "event": "scheduled as 6b15e6d5e64ea5ccb4eb8bdc"
+          "at": "2026-12-07T01:30:59.511Z",
+          "event": "scheduled as 6b160c53c706e62d561c1e49"
         }
       ]
     },
     {
-      "key": "ef171856212d75067828e9b3",
+      "key": "7ed8b626f416f9533bda924b",
       "videoId": "tiktok-2026-12-19-a",
       "batchId": "2026-12-13_7d",
       "platform": "tiktok",
@@ -5653,81 +5653,81 @@
       "caption": "POV: You used this sound and got {count} followers",
       "audioId": "trk-jersey-club",
       "variant": "profile",
-      "countTier": "1M",
+      "countTier": "10K",
       "lengthTier": "18s",
-      "keywordSet": "viral",
-      "title": "POV: you used this sound #fyp #viral #trending",
+      "keywordSet": "plain",
+      "title": "POV: you used this sound #fyp",
       "text": "growth time-lapse animation · simulated numbers",
-      "dueAt": "2026-12-19T10:19:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-19-a-8436936d8aca.mp4",
+      "dueAt": "2026-12-19T12:11:00-06:00",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-19-a-fe879284c1f6.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6d6ae5ec0475a71a5c1",
+      "remoteId": "6b160c5468318216fac60f4c",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.814Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:46.222Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-19-a-8436936d8aca.mp4"
+          "at": "2026-12-07T01:30:33.586Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-19-a-fe879284c1f6.mp4"
         },
         {
-          "at": "2026-12-06T22:51:01.861Z",
+          "at": "2026-12-07T01:30:59.512Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:51:02.491Z",
-          "event": "scheduled as 6b15e6d6ae5ec0475a71a5c1"
+          "at": "2026-12-07T01:31:01.036Z",
+          "event": "scheduled as 6b160c5468318216fac60f4c"
         }
       ]
     },
     {
-      "key": "054477bbd39e32fafc51da52",
+      "key": "d12a21881c226f4edc2155e8",
       "videoId": "tiktok-2026-12-19-b",
       "batchId": "2026-12-13_7d",
       "platform": "tiktok",
       "file": "/home/user/viral-tracker-shorts/out/batches/2026-12-13_7d/tiktok/tiktok-2026-12-19-b.mp4",
       "audioMode": "embedded",
-      "caption": "POV: Getting {count} followers",
-      "audioId": "trk-vocal-afrobeats-run-it-up",
+      "caption": "POV: You wake up and this happened",
+      "audioId": "trk-vocal-edm-wake-up",
       "variant": "analytics",
-      "countTier": "300",
+      "countTier": "1K",
       "lengthTier": "18s",
-      "keywordSet": "growth",
-      "title": "POV: getting there #fyp #growth #followers",
+      "keywordSet": "small-creator",
+      "title": "POV: you wake up and this happened #fyp #smallcreator #newcreator",
       "text": "growth time-lapse animation · simulated numbers",
-      "dueAt": "2026-12-19T22:14:00-06:00",
-      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-19-b-dae1d00ed559.mp4",
+      "dueAt": "2026-12-19T16:08:00-06:00",
+      "mediaUrl": "https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-19-b-3d0ae7d8ae09.mp4",
       "status": "scheduled",
       "attempts": 1,
-      "remoteId": "6b15e6d616d4a81b5af762b3",
+      "remoteId": "6b160c5616d4a81b5a0c6e10",
       "lastError": null,
       "history": [
         {
-          "at": "2026-12-06T22:50:19.227Z",
+          "at": "2026-12-07T01:29:51.814Z",
           "event": "queued (pending approval)"
         },
         {
-          "at": "2026-12-06T22:50:19.229Z",
+          "at": "2026-12-07T01:29:59.338Z",
           "event": "approved"
         },
         {
-          "at": "2026-12-06T22:50:47.117Z",
-          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-19-b-dae1d00ed559.mp4"
+          "at": "2026-12-07T01:30:34.549Z",
+          "event": "uploaded, publicly retrievable: https://pub-5b52fac80f8044f19cda75ecf9b5d076.r2.dev/vts/2026-12-13_7d/tiktok-2026-12-19-b-3d0ae7d8ae09.mp4"
         },
         {
-          "at": "2026-12-06T22:51:02.493Z",
+          "at": "2026-12-07T01:31:01.038Z",
           "event": "attempt 1 via buffer"
         },
         {
-          "at": "2026-12-06T22:51:02.983Z",
-          "event": "scheduled as 6b15e6d616d4a81b5af762b3"
+          "at": "2026-12-07T01:31:02.506Z",
+          "event": "scheduled as 6b160c5616d4a81b5a0c6e10"
         }
       ]
     }

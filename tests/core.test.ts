@@ -209,10 +209,11 @@ test("batch plan: 2/day/platform, unique ids and slots, varied final counts, no 
       const sig = (p: (typeof ps)[number]) => `${p.spec.caption}#${p.spec.audio.soundId}#${p.spec.variant}#${p.spec.countTier}`;
       assert.notEqual(sig(ps[i]), sig(ps[i - 1]));
     }
-    // every video ends on its own number, from the hundreds up to over a billion
+    // every video ends on its own number
     const ends = ps.map((p) => p.spec.endCount);
     assert.ok(new Set(ends).size >= ends.length - 3, "final counts are almost all different");
-    assert.ok(Math.min(...ends) < 500 && Math.max(...ends) > 1e9);
+    // believable sizes only: from the hundreds up to the low hundreds of thousands
+    assert.ok(Math.min(...ends) < 500 && Math.max(...ends) > 85000 && Math.max(...ends) < 200000);
     for (const p of ps) {
       const tier = loadChannels().countTiers!.find((t) => t.id === p.spec.countTier)!;
       assert.ok(p.spec.endCount >= tier.base && p.spec.endCount <= tier.base * 1.61 && p.spec.snapshots[0].count === 0);

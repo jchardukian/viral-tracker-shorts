@@ -107,6 +107,12 @@ export async function reschedulePost(cfg: BufferConfig, id: string, dueAt: strin
   return { dueAt: out.post.dueAt, status: out.post.status, assets: (out.post.assets ?? []).length };
 }
 
+/** Remove a post that Buffer has not sent yet. Used when a scheduled batch is rebuilt. */
+export async function deletePost(cfg: BufferConfig, id: string): Promise<void> {
+  const out = (await gql(cfg, "mutation Del($input: DeletePostInput!) { deletePost(input: $input) { __typename ... on DeletePostSuccess { id } ... on MutationError { message } } }", { input: { id } })).deletePost;
+  if (out?.__typename !== "DeletePostSuccess") throw new PermanentError(`Buffer ${out?.__typename ?? "unknown response"}: ${out?.message ?? "no message"}`);
+}
+
 export interface RemoteChannel {
   id: string;
   name: string;
