@@ -5,71 +5,51 @@
   "weights": {
     "youtube": {
       "caption": {
-        "POV: This finally happens to you": 0.1329,
-        "POV: Your channel finally takes off": 0.1205,
-        "POV: You used this sound and got {count} subscribers": 0.1116,
-        "Will you subscribe?": 0.1116,
-        "POV: Getting {count} subscribers": 0.1116,
-        "POV: You wake up and this happened": 0.1116,
-        "Imagine waking up to this": 0.105,
-        "Use this song to go viral": 0.1042,
-        "One viral video changes everything": 0.0911
+        "POV: This finally happens to you": 0.2819,
+        "POV: Your channel finally takes off": 0.2562,
+        "POV: You wake up and this happened": 0.238,
+        "Imagine waking up to this": 0.2239
       },
       "audio_id": {
-        "trk-phonk-cowbell": 0.092,
-        "trk-hype-trap": 0.0717,
-        "trk-jersey-club": 0.0712,
-        "trk-vocal-pop-trillion": 0.0668,
-        "trk-vocal-trap-chant": 0.0668,
-        "trk-vocal-rnb-numbers": 0.0668,
-        "trk-vocal-edm-wake-up": 0.0668,
-        "trk-vocal-afrobeats-run-it-up": 0.0668,
-        "trk-vocal-poppunk-blow-up": 0.0668,
-        "trk-vocal-kpop-oh-my": 0.0668,
-        "trk-vocal-drill-check-the-count": 0.0668,
-        "trk-phonk-cowbell-2": 0.0668,
-        "trk-hyperpop": 0.0649,
-        "trk-feelgood-pop": 0.0529,
-        "trk-funk-house": 0.0458
+        "trk-phonk-cowbell": 0.0922,
+        "trk-hype-trap": 0.0716,
+        "trk-jersey-club": 0.0711,
+        "trk-vocal-pop-trillion": 0.0669,
+        "trk-vocal-trap-chant": 0.0669,
+        "trk-vocal-rnb-numbers": 0.0669,
+        "trk-vocal-edm-wake-up": 0.0669,
+        "trk-vocal-afrobeats-run-it-up": 0.0669,
+        "trk-vocal-poppunk-blow-up": 0.0669,
+        "trk-vocal-kpop-oh-my": 0.0669,
+        "trk-vocal-drill-check-the-count": 0.0669,
+        "trk-phonk-cowbell-2": 0.0669,
+        "trk-hyperpop": 0.0648,
+        "trk-feelgood-pop": 0.0528,
+        "trk-funk-house": 0.0457
       },
       "count_tier": {
-        "300": 0.2036,
-        "10K": 0.2227,
-        "100K": 0.1969,
-        "1K": 0.1884,
-        "5K": 0.1884
+        "300": 0.2509,
+        "10K": 0.2741,
+        "100K": 0.2425,
+        "5K": 0.2325
       },
       "length_tier": {
-        "18s": 0.3695,
-        "13s": 0.3378,
-        "9s": 0.2927
+        "18s": 0.5214,
+        "13s": 0.4786
       },
       "post_time": {
-        "15:26": 0.2145,
-        "07:13": 0.1932,
-        "09:41": 0.1898,
-        "21:52": 0.1838,
-        "11:07": 0.1294,
-        "18:23": 0.0893
-      },
-      "keyword_set": {
-        "plain": 0.25,
-        "growth": 0.25,
-        "small-creator": 0.25,
-        "viral": 0.25
+        "15:26": 0.2729,
+        "07:13": 0.247,
+        "09:41": 0.243,
+        "21:52": 0.2371
       }
     },
     "tiktok": {
       "caption": {
-        "POV: This finally happens to you": 0.1491,
-        "The follower growth everyone wants": 0.1149,
-        "POV: You used this sound and got {count} followers": 0.1111,
-        "Will you follow?": 0.1111,
-        "POV: Getting {count} followers": 0.1111,
-        "POV: You wake up and this happened": 0.1111,
-        "POV: Your TikTok finally blows up": 0.1073,
-        "Use this sound to go viral": 0.1054,
-        "Imagine opening TikTok to this": 0.0789
+        "POV: This finally happens to you": 0.3338,
+        "POV: You wake up and this happened": 0.2489,
+        "POV: Your TikTok finally blows up": 0.2405,
+        "Imagine opening TikTok to this": 0.1768
       },
       "audio_id": {
         "trk-phonk-cowbell": 0.0952,
@@ -93,30 +73,20 @@
         "profile": 0.4352
       },
       "count_tier": {
-        "300": 0.2226,
-        "100K": 0.2192,
-        "1K": 0.196,
-        "5K": 0.196,
-        "10K": 0.1662
+        "300": 0.2768,
+        "100K": 0.2726,
+        "5K": 0.2438,
+        "10K": 0.2068
       },
       "length_tier": {
-        "18s": 0.4203,
-        "13s": 0.3195,
-        "9s": 0.2602
+        "18s": 0.5654,
+        "13s": 0.4346
       },
       "post_time": {
-        "19:37": 0.242,
-        "10:19": 0.1741,
-        "07:47": 0.1622,
-        "12:11": 0.1445,
-        "16:08": 0.1386,
-        "22:14": 0.1386
-      },
-      "keyword_set": {
-        "plain": 0.2532,
-        "growth": 0.2489,
-        "small-creator": 0.2489,
-        "viral": 0.2489
+        "19:37": 0.335,
+        "10:19": 0.243,
+        "07:47": 0.227,
+        "16:08": 0.195
       }
     }
   },

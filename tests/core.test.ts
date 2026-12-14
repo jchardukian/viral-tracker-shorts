@@ -373,7 +373,7 @@ test("14-day experiment: 28 posts per platform, every pair of factors balanced, 
     assert.ok(count((p) => `${p.spec.captionKey}|${p.spec.audio.soundId}`).size >= 24, "captions and sounds are mixed, not paired");
     assert.ok(spread(count((p) => `${p.spec.captionKey}|${slot(p)}`)) <= 3 && spread(count((p) => `${p.spec.audio.soundId}|${week(p)}`)) <= 3);
     // nothing is tied to a time of day or a week
-    assert.ok(spread(count((p) => p.spec.countTier!)) <= 1 && count((p) => p.spec.countTier!).size === 5, "five count sizes, even shares");
+    assert.ok(spread(count((p) => p.spec.countTier!)) <= 1 && count((p) => p.spec.countTier!).size === loadChannels().countTiers!.length, "every count size, even shares");
     // posting times: every time in both pools is used about equally, earlier pool first each day
     const pools = loadSchedule().slots[platform];
     const byClock = count(time);
@@ -389,9 +389,11 @@ test("14-day experiment: 28 posts per platform, every pair of factors balanced, 
     assert.ok(ps.every((p) => p.title.endsWith(kws.find((k) => k.id === p.keywordSet)!.tags) && !/\s#\w+.*\s[A-Z]/.test(p.title)));
     // video length: three buckets, even shares, and the rendered length follows the bucket
     const lens = count((p) => p.spec.lengthTier!);
-    assert.ok(lens.size === 3 && spread(lens) <= 1);
+    const tiers = [...loadChannels().lengthTiers!].sort((x, y) => x.seconds - y.seconds);
+    assert.ok(lens.size === tiers.length && spread(lens) <= 1);
     const mean = (id: string) => { const v = ps.filter((p) => p.spec.lengthTier === id).map((p) => p.spec.durationSec); return v.reduce((a, b) => a + b, 0) / v.length; };
-    assert.ok(mean("9s") < mean("13s") && mean("13s") < mean("18s") && mean("9s") > 7 && mean("18s") < 20.5);
+    for (let i = 1; i < tiers.length; i++) assert.ok(mean(tiers[i - 1].id) < mean(tiers[i].id));
+    assert.ok(mean(tiers[0].id) > 7 && mean(tiers[tiers.length - 1].id) < 20.5);
     for (const f of [(p: (typeof ps)[number]) => p.spec.captionKey, (p: (typeof ps)[number]) => p.spec.audio.soundId!, (p: (typeof ps)[number]) => p.spec.variant, (p: (typeof ps)[number]) => p.spec.countTier!, (p: (typeof ps)[number]) => p.spec.lengthTier!]) {
       // any option with enough posts to split must appear in both daily slots and both weeks
       const totals = count(f);

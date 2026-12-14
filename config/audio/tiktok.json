@@ -74,7 +74,8 @@
       "bpm": 124,
       "beatOffsetSec": 0.023,
       "activeFrom": "2026-11-21",
-      "expiresAt": "2027-03-31"
+      "expiresAt": "2026-12-13",
+      "benched": "2026-12-13: paused after the stay rate fell in the first week these ran; kept for possible single-variable retest"
     },
     {
       "id": "trk-hype-trap",
@@ -149,7 +150,8 @@
       "bpm": 122,
       "beatOffsetSec": 0.012,
       "activeFrom": "2026-11-21",
-      "expiresAt": "2027-03-31"
+      "expiresAt": "2026-12-13",
+      "benched": "2026-12-13: paused after the stay rate fell in the first week these ran; kept for possible single-variable retest"
     },
     {
       "id": "trk-vocal-pop-trillion",
@@ -174,7 +176,8 @@
       "bpm": 124,
       "beatOffsetSec": 0.023,
       "activeFrom": "2026-11-22",
-      "expiresAt": "2027-03-31"
+      "expiresAt": "2026-12-13",
+      "benched": "2026-12-13: paused after the stay rate fell in the first week these ran; kept for possible single-variable retest"
     },
     {
       "id": "trk-vocal-trap-chant",
@@ -199,7 +202,8 @@
       "bpm": 150,
       "beatOffsetSec": 0.023,
       "activeFrom": "2026-11-22",
-      "expiresAt": "2027-03-31"
+      "expiresAt": "2026-12-13",
+      "benched": "2026-12-13: paused after the stay rate fell in the first week these ran; kept for possible single-variable retest"
     },
     {
       "id": "trk-vocal-rnb-numbers",
@@ -224,7 +228,8 @@
       "bpm": 110,
       "beatOffsetSec": 0.035,
       "activeFrom": "2026-11-22",
-      "expiresAt": "2027-03-31"
+      "expiresAt": "2026-12-13",
+      "benched": "2026-12-13: paused after the stay rate fell in the first week these ran; kept for possible single-variable retest"
     },
     {
       "id": "trk-vocal-edm-wake-up",
@@ -249,7 +254,8 @@
       "bpm": 128,
       "beatOffsetSec": 0.035,
       "activeFrom": "2026-11-22",
-      "expiresAt": "2027-03-31"
+      "expiresAt": "2026-12-13",
+      "benched": "2026-12-13: paused after the stay rate fell in the first week these ran; kept for possible single-variable retest"
     },
     {
       "id": "trk-vocal-afrobeats-run-it-up",
@@ -274,7 +280,8 @@
       "bpm": 104,
       "beatOffsetSec": 0.035,
       "activeFrom": "2026-11-22",
-      "expiresAt": "2027-03-31"
+      "expiresAt": "2026-12-13",
+      "benched": "2026-12-13: paused after the stay rate fell in the first week these ran; kept for possible single-variable retest"
     },
     {
       "id": "trk-vocal-poppunk-blow-up",
@@ -299,7 +306,8 @@
       "bpm": 170,
       "beatOffsetSec": 0.139,
       "activeFrom": "2026-11-22",
-      "expiresAt": "2027-03-31"
+      "expiresAt": "2026-12-13",
+      "benched": "2026-12-13: paused after the stay rate fell in the first week these ran; kept for possible single-variable retest"
     },
     {
       "id": "trk-vocal-kpop-oh-my",
@@ -324,7 +332,8 @@
       "bpm": 122,
       "beatOffsetSec": 0.023,
       "activeFrom": "2026-11-22",
-      "expiresAt": "2027-03-31"
+      "expiresAt": "2026-12-13",
+      "benched": "2026-12-13: paused after the stay rate fell in the first week these ran; kept for possible single-variable retest"
     },
     {
       "id": "trk-vocal-drill-check-the-count",
@@ -349,7 +358,8 @@
       "bpm": 142,
       "beatOffsetSec": 0.012,
       "activeFrom": "2026-11-22",
-      "expiresAt": "2027-03-31"
+      "expiresAt": "2026-12-13",
+      "benched": "2026-12-13: paused after the stay rate fell in the first week these ran; kept for possible single-variable retest"
     },
     {
       "id": "trk-phonk-cowbell-2",

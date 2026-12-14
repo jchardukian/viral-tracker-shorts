@@ -43,7 +43,7 @@ youtube,6b0239c7d5eabfb8cc70388c,youtube-2026-12-01-a,2026-12-01,Use this song t
 youtube,6b0239c70247969092120fdb,youtube-2026-12-01-b,2026-12-01,One viral video changes everything,trk-funk-house,dashboard,300,,18s,18:23,plain,93,12,,,,https://www.youtube.com/watch?v=wmceZWyM9fE,manual
 tiktok,6b0239d8cc364169c11796f5,tiktok-2026-12-02-a,2026-12-02,Use this sound to go viral,trk-hype-trap,profile,1B,,18s,07:47,plain,25,,,,0,https://www.tiktok.com/@oh.my.trillion/video/7714702668979096845?utm_campaign=tt4d_open_api&utm_source=7103819247981182978,buffer
 tiktok,6b0239d9cc364169c117973b,tiktok-2026-12-02-b,2026-12-02,Imagine opening TikTok to this,trk-feelgood-pop,profile,1B,,13s,22:14,plain,12,,,,0,https://www.tiktok.com/@oh.my.trillion/video/7714926144356732173?utm_campaign=tt4d_open_api&utm_source=7103819247981182978,buffer
-youtube,6b0239c8846b0ee9074baef7,youtube-2026-12-02-a,2026-12-02,POV: Your channel finally takes off,trk-jersey-club,dashboard,10K,,18s,07:13,plain,923,39.9,,,,https://www.youtube.com/watch?v=85blIF9BtlM,manual
+youtube,6b0239c8846b0ee9074baef7,youtube-2026-12-02-a,2026-12-02,POV: Your channel finally takes off,trk-jersey-club,dashboard,10K,,18s,07:13,plain,923,39.8,,,,https://www.youtube.com/watch?v=85blIF9BtlM,manual
 youtube,6b0239c8846b0ee9074baf2e,youtube-2026-12-02-b,2026-12-02,POV: Your channel finally takes off,trk-hyperpop,dashboard,100K,,18s,15:26,plain,797,37.2,,,,https://www.youtube.com/watch?v=NYi9bTWog6g,manual
 tiktok,6b0239d9cc364169c117977c,tiktok-2026-12-03-a,2026-12-03,POV: Your TikTok finally blows up,trk-funk-house,profile,10K,,13s,07:47,plain,10,,,,0,https://www.tiktok.com/@oh.my.trillion/video/7715073880875879694?utm_campaign=tt4d_open_api&utm_source=7103819247981182978,buffer
 tiktok,6b0239dac72676f5e9f0eb8e,tiktok-2026-12-03-b,2026-12-03,The follower growth everyone wants,trk-hyperpop,analytics,10K,,13s,19:37,plain,10,,,,0,https://www.tiktok.com/@oh.my.trillion/video/7715256818716445965?utm_campaign=tt4d_open_api&utm_source=7103819247981182978,buffer
@@ -52,7 +52,7 @@ youtube,6b0239cad864a0110586f800,youtube-2026-12-03-b,2026-12-03,Imagine waking 
 tiktok,6b0239dad864a0110586fc8e,tiktok-2026-12-04-a,2026-12-04,Use this sound to go viral,trk-feelgood-pop,analytics,100K,,13s,10:19,plain,47,,,,0,https://www.tiktok.com/@oh.my.trillion/video/7715484125745990925?utm_campaign=tt4d_open_api&utm_source=7103819247981182978,buffer
 tiktok,6b0239dbd5eabfb8cc703ec7,tiktok-2026-12-04-b,2026-12-04,POV: Your TikTok finally blows up,trk-hyperpop,profile,300,,13s,16:08,plain,9,,,,0,https://www.tiktok.com/@oh.my.trillion/video/7715573993775975694?utm_campaign=tt4d_open_api&utm_source=7103819247981182978,buffer
 youtube,6b0239cad864a0110586f829,youtube-2026-12-04-a,2026-12-04,Imagine waking up to this,trk-feelgood-pop,dashboard,1M,,13s,11:07,plain,115,18,,,,https://www.youtube.com/shorts/q9OLuhhY7-U,manual
-youtube,6b0239cb0247969092121054,youtube-2026-12-04-b,2026-12-04,One viral video changes everything,trk-phonk-cowbell,dashboard,1B,,13s,21:52,plain,991,39.4,,,,https://www.youtube.com/shorts/Lr2by7EtnhI,manual
+youtube,6b0239cb0247969092121054,youtube-2026-12-04-b,2026-12-04,One viral video changes everything,trk-phonk-cowbell,dashboard,1B,,13s,21:52,plain,991,41.9,,,,https://www.youtube.com/shorts/Lr2by7EtnhI,manual
 tiktok,6b0239dcd5eabfb8cc703ef6,tiktok-2026-12-05-a,2026-12-05,POV: Your TikTok finally blows up,trk-jersey-club,analytics,1B,,13s,12:11,plain,9,,,,0,https://www.tiktok.com/@oh.my.trillion/video/7715884109708446990?utm_campaign=tt4d_open_api&utm_source=7103819247981182978,buffer
 tiktok,6b0239dcc72676f5e9f0ebdf,tiktok-2026-12-05-b,2026-12-05,Imagine opening TikTok to this,trk-funk-house,analytics,300,,13s,19:37,plain,30,,,,0,https://www.tiktok.com/@oh.my.trillion/video/7715998966185282830?utm_campaign=tt4d_open_api&utm_source=7103819247981182978,buffer
 youtube,6b0239cb0247969092121086,youtube-2026-12-05-a,2026-12-05,Imagine waking up to this,trk-hype-trap,dashboard,10K,,18s,11:07,plain,375,51.1,,,,https://www.youtube.com/shorts/9ftu2yCPxvA,manual
@@ -86,30 +86,57 @@ tiktok,6b0cac903e3c740122f36b5d,tiktok-2026-12-12-b,2026-12-12,POV: You used thi
 youtube,6b0cac88fdca5b48940e1020,youtube-2026-12-12-a,2026-12-12,POV: Your channel finally takes off,trk-vocal-drill-check-the-count,dashboard,100K,,18s,11:07,plain,88,,,,,https://www.youtube.com/shorts/U_EKcF_PWp4,buffer
 youtube,6b0cac88ccd8867028391da8,youtube-2026-12-12-b,2026-12-12,Will you subscribe?,trk-phonk-cowbell,dashboard,300,,13s,21:52,plain,,,,,,https://www.youtube.com/shorts/4JSDWOOK7mg,
 tiktok,6b160c4be64ea5ccb4000a16,tiktok-2026-12-13-a,2026-12-13,POV: You wake up and this happened,trk-vocal-afrobeats-run-it-up,analytics,5K,,9s,07:47,viral,3,,,,,https://www.tiktok.com/@oh.my.trillion/video/7718784525815303437?utm_campaign=tt4d_open_api&utm_source=7103819247981182978,buffer
-tiktok,6b160c4bc706e62d561c17dd,tiktok-2026-12-13-b,2026-12-13,POV: Getting {count} followers,trk-vocal-drill-check-the-count,analytics,5K,,13s,19:37,plain,,,,,,,
 youtube,6b160c40e64ea5ccb4000447,youtube-2026-12-13-a,2026-12-13,POV: You used this sound and got {count} subscribers,trk-vocal-drill-check-the-count,dashboard,5K,,18s,09:41,viral,,,,,,https://www.youtube.com/shorts/c_OBSeUx_Sk,
 youtube,6b160c4268318216fac60171,youtube-2026-12-13-b,2026-12-13,POV: Getting {count} subscribers,trk-phonk-cowbell-2,dashboard,100K,,13s,15:26,viral,,,,,,https://www.youtube.com/shorts/vCPRRVRbFF8,
-tiktok,6b160c4cae5ec0475a86b43c,tiktok-2026-12-14-a,2026-12-14,POV: Getting {count} followers,trk-vocal-trap-chant,profile,100K,,9s,10:19,small-creator,,,,,,,
-tiktok,6b160c4cae5ec0475a86b4db,tiktok-2026-12-14-b,2026-12-14,Imagine opening TikTok to this,trk-funk-house,analytics,10K,,9s,22:14,growth,,,,,,,
-youtube,6b160c42e64ea5ccb4000559,youtube-2026-12-14-a,2026-12-14,Will you subscribe?,trk-vocal-pop-trillion,dashboard,100K,,9s,09:41,small-creator,,,,,,,
-youtube,6b160c43e64ea5ccb40005a9,youtube-2026-12-14-b,2026-12-14,One viral video changes everything,trk-vocal-rnb-numbers,dashboard,1K,,18s,21:52,growth,,,,,,,
-tiktok,6b160c4de64ea5ccb4000aee,tiktok-2026-12-15-a,2026-12-15,Will you follow?,trk-vocal-pop-trillion,analytics,300,,18s,10:19,growth,,,,,,,
-tiktok,6b160c4ee64ea5ccb4000b4e,tiktok-2026-12-15-b,2026-12-15,Use this sound to go viral,trk-hype-trap,profile,300,,13s,16:08,viral,,,,,,,
-youtube,6b160c44e64ea5ccb4000686,youtube-2026-12-15-a,2026-12-15,POV: You wake up and this happened,trk-phonk-cowbell,dashboard,300,,13s,07:13,plain,,,,,,,
-youtube,6b160c45ae5ec0475a86afdf,youtube-2026-12-15-b,2026-12-15,Use this song to go viral,trk-vocal-trap-chant,dashboard,10K,,9s,21:52,viral,,,,,,,
-tiktok,6b160c4ec706e62d561c1929,tiktok-2026-12-16-a,2026-12-16,POV: This finally happens to you,trk-vocal-kpop-oh-my,analytics,1K,,9s,10:19,plain,,,,,,,
-tiktok,6b160c4fe73672f5f7dcdae8,tiktok-2026-12-16-b,2026-12-16,The follower growth everyone wants,trk-feelgood-pop,profile,5K,,18s,22:14,small-creator,,,,,,,
-youtube,6b160c45e73672f5f7dcd813,youtube-2026-12-16-a,2026-12-16,POV: Your channel finally takes off,trk-vocal-poppunk-blow-up,dashboard,100K,,18s,11:07,plain,,,,,,,
-youtube,6b160c4668318216fac60488,youtube-2026-12-16-b,2026-12-16,Will you subscribe?,trk-feelgood-pop,dashboard,300,,18s,18:23,viral,,,,,,,
-tiktok,6b160c50ae5ec0475a86b611,tiktok-2026-12-17-a,2026-12-17,POV: This finally happens to you,trk-vocal-rnb-numbers,profile,100K,,13s,07:47,growth,,,,,,,
-tiktok,6b160c5068318216fac60bdd,tiktok-2026-12-17-b,2026-12-17,Will you follow?,trk-vocal-poppunk-blow-up,profile,1K,,9s,19:37,viral,,,,,,,
-youtube,6b160c4716d4a81b5a0c607d,youtube-2026-12-17-a,2026-12-17,POV: This finally happens to you,trk-hype-trap,dashboard,10K,,13s,09:41,growth,,,,,,,
-youtube,6b160c47e64ea5ccb4000839,youtube-2026-12-17-b,2026-12-17,POV: Your channel finally takes off,trk-vocal-edm-wake-up,dashboard,5K,,13s,21:52,small-creator,,,,,,,
-tiktok,6b160c52ae5ec0475a86b729,tiktok-2026-12-18-a,2026-12-18,POV: Your TikTok finally blows up,trk-phonk-cowbell-2,analytics,300,,13s,12:11,small-creator,,,,,,,
-tiktok,6b160c53c706e62d561c1e49,tiktok-2026-12-18-b,2026-12-18,POV: This finally happens to you,trk-phonk-cowbell,analytics,100K,,18s,19:37,viral,,,,,,,
-youtube,6b160c48e73672f5f7dcd89c,youtube-2026-12-18-a,2026-12-18,POV: Getting {count} subscribers,trk-vocal-kpop-oh-my,dashboard,300,,9s,11:07,growth,,,,,,,
-youtube,6b160c4968318216fac60844,youtube-2026-12-18-b,2026-12-18,POV: You wake up and this happened,trk-jersey-club,dashboard,10K,,18s,15:26,small-creator,,,,,,,
-tiktok,6b160c5468318216fac60f4c,tiktok-2026-12-19-a,2026-12-19,POV: You used this sound and got {count} followers,trk-jersey-club,profile,10K,,18s,12:11,plain,,,,,,,
-tiktok,6b160c5616d4a81b5a0c6e10,tiktok-2026-12-19-b,2026-12-19,POV: You wake up and this happened,trk-vocal-edm-wake-up,analytics,1K,,18s,16:08,small-creator,,,,,,,
-youtube,6b160c4968318216fac608d4,youtube-2026-12-19-a,2026-12-19,Imagine waking up to this,trk-hyperpop,dashboard,1K,,9s,07:13,small-creator,,,,,,,
-youtube,6b160c4a68318216fac60945,youtube-2026-12-19-b,2026-12-19,POV: This finally happens to you,trk-vocal-afrobeats-run-it-up,dashboard,5K,,9s,15:26,plain,,,,,,,
+tiktok,6b1f34515764005428abd5c1,tiktok-2026-12-14-a,2026-12-14,Imagine opening TikTok to this,trk-jersey-club,profile,100K,,13s,10:19,plain,,,,,,,
+tiktok,6b1f3452cc218f1d97d7979a,tiktok-2026-12-14-b,2026-12-14,Imagine opening TikTok to this,trk-phonk-cowbell-2,analytics,5K,,18s,19:37,plain,,,,,,,
+youtube,6b1f34425f81751efe39d9fe,youtube-2026-12-14-a,2026-12-14,POV: Your channel finally takes off,trk-phonk-cowbell,dashboard,300,,18s,09:41,plain,,,,,,,
+youtube,6b1f3442cc218f1d97d7974b,youtube-2026-12-14-b,2026-12-14,POV: You wake up and this happened,trk-hype-trap,dashboard,10K,,13s,15:26,plain,,,,,,,
+tiktok,6b1f34525f81751efe39df1b,tiktok-2026-12-15-a,2026-12-15,POV: This finally happens to you,trk-hyperpop,profile,10K,,18s,10:19,plain,,,,,,,
+tiktok,6b1f3453409ff957989f64e2,tiktok-2026-12-15-b,2026-12-15,POV: This finally happens to you,trk-phonk-cowbell-2,profile,100K,,18s,19:37,plain,,,,,,,
+youtube,6b1f34435764005428abcb39,youtube-2026-12-15-a,2026-12-15,POV: Your channel finally takes off,trk-phonk-cowbell-2,dashboard,5K,,13s,07:13,plain,,,,,,,
+youtube,6b1f34444e5641fbccf2d6f7,youtube-2026-12-15-b,2026-12-15,Imagine waking up to this,trk-phonk-cowbell,dashboard,100K,,18s,21:52,plain,,,,,,,
+tiktok,6b1f3454409ff957989f67bf,tiktok-2026-12-16-a,2026-12-16,Imagine opening TikTok to this,trk-hype-trap,analytics,300,,13s,10:19,plain,,,,,,,
+tiktok,6b1f3455bee0e9daae0ff489,tiktok-2026-12-16-b,2026-12-16,POV: Your TikTok finally blows up,trk-phonk-cowbell,analytics,300,,13s,19:37,plain,,,,,,,
+youtube,6b1f34445f81751efe39da01,youtube-2026-12-16-a,2026-12-16,POV: This finally happens to you,trk-hyperpop,dashboard,100K,,18s,07:13,plain,,,,,,,
+youtube,6b1f3445409ff957989f5af8,youtube-2026-12-16-b,2026-12-16,POV: Your channel finally takes off,trk-jersey-club,dashboard,5K,,18s,15:26,plain,,,,,,,
+tiktok,6b1f34554e5641fbccf2dfda,tiktok-2026-12-17-a,2026-12-17,POV: You wake up and this happened,trk-phonk-cowbell,analytics,10K,,18s,10:19,plain,,,,,,,
+tiktok,6b1f34565f81751efe39e06f,tiktok-2026-12-17-b,2026-12-17,POV: This finally happens to you,trk-phonk-cowbell,profile,300,,13s,16:08,plain,,,,,,,
+youtube,6b1f3446bee0e9daae0ff2cc,youtube-2026-12-17-a,2026-12-17,POV: This finally happens to you,trk-phonk-cowbell-2,dashboard,10K,,13s,09:41,plain,,,,,,,
+youtube,6b1f34464e5641fbccf2d80a,youtube-2026-12-17-b,2026-12-17,POV: This finally happens to you,trk-hype-trap,dashboard,300,,18s,21:52,plain,,,,,,,
+tiktok,6b1f34575764005428abd868,tiktok-2026-12-18-a,2026-12-18,POV: Your TikTok finally blows up,trk-hype-trap,profile,10K,,18s,07:47,plain,,,,,,,
+tiktok,6b1f3457bee0e9daae0ff48e,tiktok-2026-12-18-b,2026-12-18,POV: You wake up and this happened,trk-jersey-club,profile,5K,,18s,16:08,plain,,,,,,,
+youtube,6b1f34475f81751efe39da05,youtube-2026-12-18-a,2026-12-18,Imagine waking up to this,trk-jersey-club,dashboard,100K,,13s,09:41,plain,,,,,,,
+youtube,6b1f3447409ff957989f5f40,youtube-2026-12-18-b,2026-12-18,POV: You wake up and this happened,trk-hyperpop,dashboard,5K,,13s,21:52,plain,,,,,,,
+tiktok,6b1f34585f81751efe39e076,tiktok-2026-12-19-a,2026-12-19,POV: You wake up and this happened,trk-hyperpop,analytics,100K,,13s,07:47,plain,,,,,,,
+tiktok,6b1f3458409ff957989f67c4,tiktok-2026-12-19-b,2026-12-19,POV: This finally happens to you,trk-hype-trap,analytics,5K,,13s,19:37,plain,,,,,,,
+youtube,6b1f3448bee0e9daae0ff2d0,youtube-2026-12-19-a,2026-12-19,POV: Your channel finally takes off,trk-jersey-club,dashboard,10K,,18s,07:13,plain,,,,,,,
+youtube,6b1f3448bee0e9daae0ff2d1,youtube-2026-12-19-b,2026-12-19,POV: This finally happens to you,trk-hype-trap,dashboard,5K,,18s,15:26,plain,,,,,,,
+tiktok,6b1f3459bee0e9daae0ff496,tiktok-2026-12-20-a,2026-12-20,POV: This finally happens to you,trk-phonk-cowbell,analytics,5K,,18s,07:47,plain,,,,,,,
+tiktok,6b1f345a409ff957989f67c7,tiktok-2026-12-20-b,2026-12-20,POV: Your TikTok finally blows up,trk-jersey-club,analytics,100K,,18s,16:08,plain,,,,,,,
+youtube,6b1f34495764005428abd14c,youtube-2026-12-20-a,2026-12-20,POV: You wake up and this happened,trk-phonk-cowbell,dashboard,300,,13s,07:13,plain,,,,,,,
+youtube,6b1f34494e5641fbccf2d865,youtube-2026-12-20-b,2026-12-20,Imagine waking up to this,trk-phonk-cowbell-2,dashboard,300,,18s,15:26,plain,,,,,,,
+tiktok,6b1f345acc218f1d97d798ea,tiktok-2026-12-21-a,2026-12-21,POV: Your TikTok finally blows up,trk-phonk-cowbell,profile,5K,,13s,07:47,plain,,,,,,,
+tiktok,6b1f345b4e5641fbccf2dff9,tiktok-2026-12-21-b,2026-12-21,POV: You wake up and this happened,trk-jersey-club,analytics,10K,,13s,19:37,plain,,,,,,,
+youtube,6b1f344a4e5641fbccf2d866,youtube-2026-12-21-a,2026-12-21,POV: You wake up and this happened,trk-jersey-club,dashboard,10K,,18s,09:41,plain,,,,,,,
+youtube,6b1f344b5f81751efe39df0a,youtube-2026-12-21-b,2026-12-21,POV: Your channel finally takes off,trk-hyperpop,dashboard,300,,13s,15:26,plain,,,,,,,
+tiktok,6b1f345ccc218f1d97d798f0,tiktok-2026-12-22-a,2026-12-22,POV: This finally happens to you,trk-jersey-club,analytics,300,,18s,07:47,plain,,,,,,,
+tiktok,6b1f345c4e5641fbccf2dfff,tiktok-2026-12-22-b,2026-12-22,Imagine opening TikTok to this,trk-phonk-cowbell,analytics,100K,,18s,16:08,plain,,,,,,,
+youtube,6b1f344b4e5641fbccf2db76,youtube-2026-12-22-a,2026-12-22,POV: This finally happens to you,trk-phonk-cowbell,dashboard,5K,,18s,07:13,plain,,,,,,,
+youtube,6b1f344c4e5641fbccf2db77,youtube-2026-12-22-b,2026-12-22,POV: You wake up and this happened,trk-phonk-cowbell-2,dashboard,100K,,18s,15:26,plain,,,,,,,
+tiktok,6b1f345d409ff957989f67d2,tiktok-2026-12-23-a,2026-12-23,POV: Your TikTok finally blows up,trk-phonk-cowbell-2,analytics,5K,,18s,10:19,plain,,,,,,,
+tiktok,6b1f345e409ff957989f6834,tiktok-2026-12-23-b,2026-12-23,POV: Your TikTok finally blows up,trk-hyperpop,analytics,300,,18s,19:37,plain,,,,,,,
+youtube,6b1f344c5f81751efe39df0e,youtube-2026-12-23-a,2026-12-23,POV: Your channel finally takes off,trk-hype-trap,dashboard,100K,,13s,07:13,plain,,,,,,,
+youtube,6b1f344dbee0e9daae0ff2de,youtube-2026-12-23-b,2026-12-23,Imagine waking up to this,trk-phonk-cowbell,dashboard,10K,,13s,21:52,plain,,,,,,,
+tiktok,6b1f345e409ff957989f6837,tiktok-2026-12-24-a,2026-12-24,POV: You wake up and this happened,trk-phonk-cowbell-2,profile,300,,13s,07:47,plain,,,,,,,
+tiktok,6b1f345f409ff957989f6838,tiktok-2026-12-24-b,2026-12-24,Imagine opening TikTok to this,trk-phonk-cowbell,profile,10K,,18s,19:37,plain,,,,,,,
+youtube,6b1f344e5764005428abd346,youtube-2026-12-24-a,2026-12-24,POV: You wake up and this happened,trk-hyperpop,dashboard,300,,18s,09:41,plain,,,,,,,
+youtube,6b1f344e409ff957989f6016,youtube-2026-12-24-b,2026-12-24,POV: This finally happens to you,trk-jersey-club,dashboard,300,,13s,21:52,plain,,,,,,,
+tiktok,6b1f345f5764005428abd975,tiktok-2026-12-25-a,2026-12-25,POV: This finally happens to you,trk-phonk-cowbell,analytics,100K,,13s,10:19,plain,,,,,,,
+tiktok,6b1f34605f81751efe39e1ff,tiktok-2026-12-25-b,2026-12-25,POV: You wake up and this happened,trk-hype-trap,profile,100K,,18s,19:37,plain,,,,,,,
+youtube,6b1f344f5764005428abd34a,youtube-2026-12-25-a,2026-12-25,Imagine waking up to this,trk-hyperpop,dashboard,10K,,18s,07:13,plain,,,,,,,
+youtube,6b1f344fcc218f1d97d79797,youtube-2026-12-25-b,2026-12-25,POV: This finally happens to you,trk-phonk-cowbell,dashboard,100K,,13s,15:26,plain,,,,,,,
+tiktok,6b1f3461cc218f1d97d798f7,tiktok-2026-12-26-a,2026-12-26,POV: This finally happens to you,trk-jersey-club,profile,300,,18s,10:19,plain,,,,,,,
+tiktok,6b1f34615f81751efe39e265,tiktok-2026-12-26-b,2026-12-26,POV: This finally happens to you,trk-phonk-cowbell-2,analytics,10K,,13s,16:08,plain,,,,,,,
+youtube,6b1f3450cc218f1d97d79798,youtube-2026-12-26-a,2026-12-26,Imagine waking up to this,trk-hype-trap,dashboard,5K,,13s,09:41,plain,,,,,,,
+youtube,6b1f34504e5641fbccf2dd17,youtube-2026-12-26-b,2026-12-26,POV: Your channel finally takes off,trk-phonk-cowbell-2,dashboard,10K,,18s,21:52,plain,,,,,,,

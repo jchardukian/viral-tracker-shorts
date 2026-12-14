@@ -7,10 +7,6 @@
       "base": 230
     },
     {
-      "id": "1K",
-      "base": 900
-    },
-    {
       "id": "5K",
       "base": 4200
     },
@@ -24,10 +20,6 @@
     }
   ],
   "lengthTiers": [
-    {
-      "id": "9s",
-      "seconds": 9
-    },
     {
       "id": "13s",
       "seconds": 13
