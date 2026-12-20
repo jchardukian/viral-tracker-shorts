@@ -5,88 +5,88 @@
   "weights": {
     "youtube": {
       "caption": {
-        "POV: This finally happens to you": 0.2819,
-        "POV: Your channel finally takes off": 0.2562,
-        "POV: You wake up and this happened": 0.238,
-        "Imagine waking up to this": 0.2239
+        "POV: This finally happens to you": 0.2719,
+        "POV: Your channel finally takes off": 0.2704,
+        "Imagine waking up to this": 0.2318,
+        "POV: You wake up and this happened": 0.2259
       },
       "audio_id": {
-        "trk-phonk-cowbell": 0.0922,
-        "trk-hype-trap": 0.0716,
-        "trk-jersey-club": 0.0711,
-        "trk-vocal-pop-trillion": 0.0669,
-        "trk-vocal-trap-chant": 0.0669,
-        "trk-vocal-rnb-numbers": 0.0669,
-        "trk-vocal-edm-wake-up": 0.0669,
-        "trk-vocal-afrobeats-run-it-up": 0.0669,
-        "trk-vocal-poppunk-blow-up": 0.0669,
-        "trk-vocal-kpop-oh-my": 0.0669,
-        "trk-vocal-drill-check-the-count": 0.0669,
-        "trk-phonk-cowbell-2": 0.0669,
-        "trk-hyperpop": 0.0648,
-        "trk-feelgood-pop": 0.0528,
-        "trk-funk-house": 0.0457
+        "trk-phonk-cowbell": 0.0848,
+        "trk-phonk-cowbell-2": 0.0813,
+        "trk-hype-trap": 0.0701,
+        "trk-jersey-club": 0.0669,
+        "trk-vocal-pop-trillion": 0.0665,
+        "trk-vocal-trap-chant": 0.0665,
+        "trk-vocal-rnb-numbers": 0.0665,
+        "trk-vocal-edm-wake-up": 0.0665,
+        "trk-vocal-afrobeats-run-it-up": 0.0665,
+        "trk-vocal-poppunk-blow-up": 0.0665,
+        "trk-vocal-kpop-oh-my": 0.0665,
+        "trk-vocal-drill-check-the-count": 0.0665,
+        "trk-hyperpop": 0.063,
+        "trk-feelgood-pop": 0.0549,
+        "trk-funk-house": 0.0466
       },
       "count_tier": {
-        "300": 0.2509,
-        "10K": 0.2741,
-        "100K": 0.2425,
-        "5K": 0.2325
+        "300": 0.255,
+        "10K": 0.2812,
+        "100K": 0.2434,
+        "5K": 0.2203
       },
       "length_tier": {
-        "18s": 0.5214,
-        "13s": 0.4786
+        "13s": 0.5016,
+        "18s": 0.4984
       },
       "post_time": {
-        "15:26": 0.2729,
-        "07:13": 0.247,
-        "09:41": 0.243,
-        "21:52": 0.2371
+        "07:13": 0.2737,
+        "15:26": 0.2566,
+        "09:41": 0.2375,
+        "21:52": 0.2322
       }
     },
     "tiktok": {
       "caption": {
-        "POV: This finally happens to you": 0.3338,
-        "POV: You wake up and this happened": 0.2489,
-        "POV: Your TikTok finally blows up": 0.2405,
-        "Imagine opening TikTok to this": 0.1768
+        "POV: Your TikTok finally blows up": 0.2736,
+        "POV: This finally happens to you": 0.2736,
+        "POV: You wake up and this happened": 0.2405,
+        "Imagine opening TikTok to this": 0.2122
       },
       "audio_id": {
-        "trk-phonk-cowbell": 0.0952,
-        "trk-jersey-club": 0.0802,
-        "trk-feelgood-pop": 0.0744,
-        "trk-vocal-pop-trillion": 0.0674,
-        "trk-vocal-trap-chant": 0.0674,
-        "trk-vocal-rnb-numbers": 0.0674,
-        "trk-vocal-edm-wake-up": 0.0674,
-        "trk-vocal-afrobeats-run-it-up": 0.0674,
-        "trk-vocal-poppunk-blow-up": 0.0674,
-        "trk-vocal-kpop-oh-my": 0.0674,
-        "trk-vocal-drill-check-the-count": 0.0674,
-        "trk-phonk-cowbell-2": 0.0674,
-        "trk-hype-trap": 0.0524,
-        "trk-funk-house": 0.0489,
-        "trk-hyperpop": 0.042
+        "trk-phonk-cowbell": 0.0986,
+        "trk-feelgood-pop": 0.0768,
+        "trk-jersey-club": 0.0696,
+        "trk-vocal-pop-trillion": 0.0684,
+        "trk-vocal-trap-chant": 0.0684,
+        "trk-vocal-rnb-numbers": 0.0684,
+        "trk-vocal-edm-wake-up": 0.0684,
+        "trk-vocal-afrobeats-run-it-up": 0.0684,
+        "trk-vocal-poppunk-blow-up": 0.0684,
+        "trk-vocal-kpop-oh-my": 0.0684,
+        "trk-vocal-drill-check-the-count": 0.0684,
+        "trk-phonk-cowbell-2": 0.0684,
+        "trk-hype-trap": 0.0514,
+        "trk-funk-house": 0.0502,
+        "trk-hyperpop": 0.0381
       },
       "template_variant": {
-        "analytics": 0.5648,
-        "profile": 0.4352
+        "analytics": 0.5897,
+        "profile": 0.4103
       },
       "count_tier": {
-        "300": 0.2768,
-        "100K": 0.2726,
-        "5K": 0.2438,
-        "10K": 0.2068
+        "300": 0.3162,
+        "100K": 0.2547,
+        "10K": 0.2405,
+        "5K": 0.1885
       },
       "length_tier": {
-        "18s": 0.5654,
-        "13s": 0.4346
+        "18s": 0.55,
+        "13s": 0.45
       },
       "post_time": {
-        "19:37": 0.335,
-        "10:19": 0.243,
-        "07:47": 0.227,
-        "16:08": 0.195
+        "19:37": 0.3463,
+        "10:19": 0.2544,
+        "07:47": 0.2019,
+        "16:08": 0.1975
       }
     }
   },
