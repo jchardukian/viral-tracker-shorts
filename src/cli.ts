@@ -17,6 +17,8 @@ import { readJson } from "./spec.ts";
 import { DryRunPublisher, publishQueue, Queue, slotKey } from "./publish/queue.ts";
 import { loadCaptions, loadChannels, TEMPLATES } from "./spec.ts";
 import { type Platform, PLATFORMS } from "./templates/types.ts";
+import { fetchSources, loadMarket, type MarketData } from "./market/data.ts";
+import { type Agent, DURATION, renderMarketStill, renderMarketVideo, SCENES } from "./market/render.ts";
 
 const argv = process.argv.slice(2);
 const cmd = argv[0];
@@ -438,6 +440,34 @@ async function main() {
     }
     summary.pendingApproval = queue.items.filter((i) => i.status === "pending_approval").length;
     console.log("\nAUTOPILOT SUMMARY\n" + JSON.stringify(summary, null, 2));
+  } else if (cmd === "market") {
+    // neighbourhood market-update videos for real estate agents (see config/market/*.json)
+    const sub = argv[1];
+    if (sub === "fetch") {
+      await fetchSources(undefined, flag("force") === "true");
+      console.log("Zillow Research files are in out/market-cache/");
+    } else if (sub === "render") {
+      const cfg = readJson<{ agent: Agent; zips: string[]; audio: string | null }>(flag("config", "config/market/sample.json")!);
+      const zips = flag("zip") ? [flag("zip")!] : cfg.zips;
+      const audio = cfg.audio && existsSync(join(ROOT, cfg.audio)) ? join(ROOT, cfg.audio) : null;
+      if (cfg.audio && !audio) console.log(`music file ${cfg.audio} not found; rendering silent`);
+      for (const zip of zips) {
+        const dataFile = join(ROOT, "data", "market", `${zip}.json`);
+        let data: MarketData;
+        if (existsSync(dataFile) && flag("refresh") !== "true") data = JSON.parse(readFileSync(dataFile, "utf8"));
+        else {
+          await fetchSources();
+          data = await loadMarket(zip);
+          mkdirSync(join(ROOT, "data", "market"), { recursive: true });
+          writeFileSync(dataFile, JSON.stringify(data, null, 1) + "\n");
+        }
+        const v = { data, agent: cfg.agent, audio };
+        const dir = join(ROOT, "out", "market", `${zip}_${data.value.month}`);
+        SCENES.forEach((s0, i) => renderMarketStill(v, Math.min(DURATION - 0.1, s0 + 4.2), join(dir, `scene${i + 1}.png`)));
+        if (flag("stills-only") !== "true") await renderMarketVideo(v, join(dir, `market_${zip}.mp4`));
+        console.log(`${zip} ${data.city}, ${data.state}: ${dir}`);
+      }
+    } else throw new Error("market fetch [--force] | market render [--config <file>] [--zip <zip>] [--refresh] [--stills-only]");
   } else if (cmd === "audio") {
     const sub = argv[1];
     if (sub === "detect") {
@@ -538,6 +568,7 @@ async function main() {
   npm run media -- upload [--id <videoId>] upload approved MP4s to R2, verify public URLs
   npm run autopilot                        weekly: record results, update weights, top up and schedule
   npm run analytics -- export|import <csv>|pull|report|recommend [--write]
+  npm run market -- fetch | render [--config <file>] [--zip <zip>] [--refresh] [--stills-only]
   npm run audio -- generate --id <id> (--prompt "..." | --like <id>) | detect <file>`);
   }
 }

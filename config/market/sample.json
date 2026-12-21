@@ -1,0 +1,11 @@
+{
+  "note": "Sample only. The agent below is made up; swap in a real agent's details per client.",
+  "agent": {
+    "name": "Alex Morgan",
+    "brokerage": "Example Realty Group",
+    "phone": "(555) 010-0199",
+    "callToAction": "Curious what your home is worth today?"
+  },
+  "zips": ["60614", "60540"],
+  "audio": "assets/audio/market/market-bright.mp3"
+}

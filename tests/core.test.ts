@@ -562,3 +562,32 @@ test("analytics: export from queue, import metrics, per-1k-view comparison", () 
   assert.ok(applyBufferMetrics(row, { id: "p", status: "sent", sentAt: null, externalLink: "https://x/2", error: null, metrics: [{ type: "views", name: "Views", value: 5000, unit: null }, { type: "shares", name: "Shares", value: 3, unit: null }] }));
   assert.deepEqual([row.views, row.shares, row.post_url, row.source], ["5000", "3", "https://x/2", "buffer"]);
 });
+
+// ---- market-update videos ----
+import { latestStat, metroKey, monthly, pctChange, splitCsvLine } from "../src/market/data.ts";
+import { metroCards } from "../src/market/render.ts";
+
+test("market: CSV lines with quoted commas split correctly", () => {
+  assert.deepEqual(splitCsvLine('1,"Chicago, IL",msa,,5.5'), ["1", "Chicago, IL", "msa", "", "5.5"]);
+});
+
+test("market: latest value is compared with the same month a year earlier, blanks skipped", () => {
+  const head = ["RegionName", "2025-10-31", "2025-11-30", "2026-10-31", "2026-11-30"];
+  const s = monthly(head, ["60614", "100", "110", "", "121"]);
+  assert.deepEqual(latestStat(s), { value: 121, yearAgo: 110, month: "2026-11" });
+  assert.equal(Math.round(pctChange(121, 110)), 10);
+  assert.equal(latestStat(monthly(head, ["x", "", "", "", "5"]))?.yearAgo, null);
+});
+
+test("market: metro name maps to the name used in Zillow's metro files", () => {
+  assert.equal(metroKey("Chicago-Naperville-Elgin, IL-IN-WI"), "Chicago, IL");
+  assert.equal(metroKey("Austin-Round Rock-Georgetown, TX"), "Austin, TX");
+});
+
+test("market: a stat Zillow does not publish for a metro is left off instead of shown as zero", () => {
+  const cards = metroCards({ zip: "1", city: "c", state: "s", metro: "m", value: { value: 1, yearAgo: 1, month: "2026-11" }, series: [], source: "x",
+    metroStats: { salePrice: { value: 348000, yearAgo: 330000, month: "2026-10" } } });
+  assert.equal(cards.length, 1);
+  assert.equal(cards[0].value, "$348,000");
+  assert.match(cards[0].note, /\+5\.5% vs last year/);
+});
